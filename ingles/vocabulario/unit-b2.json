@@ -2,7 +2,7 @@
   "id": "work-planning-b2",
   "level": "B2",
   "topic": "Vocabulario B2 por temas",
-  "version": 11,
+  "version": 12,
   "cards": [
     {
       "id": "deadline",
@@ -1587,6 +1587,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/victory"
+    },
+    {
+      "id": "earthquake",
+      "word": "earthquake",
+      "es": "terremoto",
+      "en": "a sudden violent movement of the surface of the earth",
+      "example": "The earthquake destroyed several buildings.",
+      "translation": "El terremoto destruyó varios edificios.",
+      "prompt": "The ___ destroyed several buildings.",
+      "choices": [
+        {
+          "label": "earthquake",
+          "correct": true
+        },
+        {
+          "label": "spoon",
+          "correct": false
+        },
+        {
+          "label": "carpet",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/earthquake"
+    },
+    {
+      "id": "species",
+      "word": "species",
+      "es": "especie",
+      "en": "a set of animals or plants that can produce young together",
+      "example": "This bird is a rare species.",
+      "translation": "Este pájaro es una especie rara.",
+      "prompt": "This bird is a rare ___.",
+      "choices": [
+        {
+          "label": "species",
+          "correct": true
+        },
+        {
+          "label": "hammer",
+          "correct": false
+        },
+        {
+          "label": "engine",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/species"
+    },
+    {
+      "id": "soil",
+      "word": "soil",
+      "es": "suelo",
+      "en": "the material on the surface of the ground where plants grow",
+      "example": "Plants need good soil to grow.",
+      "translation": "Las plantas necesitan buen suelo para crecer.",
+      "prompt": "Plants need good ___ to grow.",
+      "choices": [
+        {
+          "label": "soil",
+          "correct": true
+        },
+        {
+          "label": "mirror",
+          "correct": false
+        },
+        {
+          "label": "thunder",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/soil"
+    },
+    {
+      "id": "volcano",
+      "word": "volcano",
+      "es": "volcán",
+      "en": "a mountain with a hole at the top where fire and smoke can come out",
+      "example": "The volcano is still active.",
+      "translation": "El volcán sigue activo.",
+      "prompt": "The ___ is still active.",
+      "choices": [
+        {
+          "label": "volcano",
+          "correct": true
+        },
+        {
+          "label": "blanket",
+          "correct": false
+        },
+        {
+          "label": "piano",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/volcano"
+    },
+    {
+      "id": "carbon",
+      "word": "carbon",
+      "es": "carbono",
+      "en": "a chemical element that is present in all living things",
+      "example": "Diamonds are made of carbon.",
+      "translation": "Los diamantes están hechos de carbono.",
+      "prompt": "Diamonds are made of ___.",
+      "choices": [
+        {
+          "label": "carbon",
+          "correct": true
+        },
+        {
+          "label": "ladder",
+          "correct": false
+        },
+        {
+          "label": "salad",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/carbon"
+    },
+    {
+      "id": "endangered",
+      "word": "endangered",
+      "es": "en peligro de extinción",
+      "en": "at risk of disappearing, used for animals and plants",
+      "example": "The panda is an endangered animal.",
+      "translation": "El panda es un animal en peligro de extinción.",
+      "prompt": "The panda is an ___ animal.",
+      "choices": [
+        {
+          "label": "endangered",
+          "correct": true
+        },
+        {
+          "label": "drum",
+          "correct": false
+        },
+        {
+          "label": "jacket",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/endangered"
     }
   ]
 }
