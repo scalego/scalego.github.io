@@ -628,6 +628,18 @@
       ]
     },
     {
+      "id": "tierra",
+      "title": "La Tierra y la naturaleza",
+      "cards": [
+        "earthquake",
+        "species",
+        "soil",
+        "volcano",
+        "carbon",
+        "endangered"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
