@@ -776,6 +776,18 @@
       ]
     },
     {
+      "id": "sociedad",
+      "title": "La sociedad y las ideas",
+      "cards": [
+        "phenomenon",
+        "variable",
+        "principle",
+        "opposition",
+        "controversy",
+        "negotiation"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
