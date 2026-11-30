@@ -2,7 +2,7 @@
   "id": "work-decisions-c1",
   "level": "C1",
   "topic": "Trabajo y decisiones",
-  "version": 11,
+  "version": 12,
   "cards": [
     {
       "id": "setback",
@@ -1419,6 +1419,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/stereotype"
+    },
+    {
+      "id": "phenomenon",
+      "word": "phenomenon",
+      "es": "fenómeno",
+      "en": "something that exists and can be seen, felt or experienced, especially something unusual",
+      "example": "The northern lights are a natural phenomenon.",
+      "translation": "Las auroras boreales son un fenómeno natural.",
+      "prompt": "The northern lights are a natural ___ that attracts thousands of visitors.",
+      "choices": [
+        {
+          "label": "phenomenon",
+          "correct": true
+        },
+        {
+          "label": "appliance",
+          "correct": false
+        },
+        {
+          "label": "garment",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/phenomenon"
+    },
+    {
+      "id": "variable",
+      "word": "variable",
+      "es": "variable",
+      "en": "a number, amount or situation that can change",
+      "example": "Price is an important variable in the study.",
+      "translation": "El precio es una variable importante en el estudio.",
+      "prompt": "Temperature is a ___ that can affect the results of the experiment.",
+      "choices": [
+        {
+          "label": "variable",
+          "correct": true
+        },
+        {
+          "label": "monument",
+          "correct": false
+        },
+        {
+          "label": "recipe",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/variable"
+    },
+    {
+      "id": "principle",
+      "word": "principle",
+      "es": "principio",
+      "en": "a basic idea or rule that explains or controls how something happens or works",
+      "example": "The machine works on a very simple principle.",
+      "translation": "La máquina funciona con un principio muy sencillo.",
+      "prompt": "She refuses to lie as a matter of ___.",
+      "choices": [
+        {
+          "label": "principle",
+          "correct": true
+        },
+        {
+          "label": "furniture",
+          "correct": false
+        },
+        {
+          "label": "kettle",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/principle"
+    },
+    {
+      "id": "opposition",
+      "word": "opposition",
+      "es": "oposición",
+      "en": "strong disagreement with an idea, plan or action",
+      "example": "There was strong opposition to the plan.",
+      "translation": "Hubo una fuerte oposición al plan.",
+      "prompt": "The proposal faced strong ___ from local residents.",
+      "choices": [
+        {
+          "label": "opposition",
+          "correct": true
+        },
+        {
+          "label": "hardware",
+          "correct": false
+        },
+        {
+          "label": "dessert",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/opposition"
+    },
+    {
+      "id": "controversy",
+      "word": "controversy",
+      "es": "polémica; controversia",
+      "en": "a lot of disagreement or argument about something",
+      "example": "The new law caused a lot of controversy.",
+      "translation": "La nueva ley causó mucha polémica.",
+      "prompt": "The decision to close the school caused great ___ in the town.",
+      "choices": [
+        {
+          "label": "controversy",
+          "correct": true
+        },
+        {
+          "label": "pottery",
+          "correct": false
+        },
+        {
+          "label": "luggage",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/controversy"
+    },
+    {
+      "id": "negotiation",
+      "word": "negotiation",
+      "es": "negociación",
+      "en": "the process of discussing something in order to reach an agreement",
+      "example": "The negotiation lasted several months.",
+      "translation": "La negociación duró varios meses.",
+      "prompt": "After a long ___, both companies reached an agreement.",
+      "choices": [
+        {
+          "label": "negotiation",
+          "correct": true
+        },
+        {
+          "label": "hallway",
+          "correct": false
+        },
+        {
+          "label": "pencil",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/negotiation"
     }
   ]
 }
