@@ -2,7 +2,7 @@
   "id": "unit-01-c2",
   "level": "C2",
   "topic": "Expresión avanzada",
-  "version": 10,
+  "version": 11,
   "cards": [
     {
       "id": "ubiquitous",
@@ -1419,6 +1419,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/trilogy"
+    },
+    {
+      "id": "legislation",
+      "word": "legislation",
+      "es": "legislación",
+      "en": "a law or set of laws suggested by a government and made official by a parliament",
+      "example": "The new legislation protects workers' rights.",
+      "translation": "La nueva legislación protege los derechos de los trabajadores.",
+      "prompt": "The government introduced new ___ to protect the environment.",
+      "choices": [
+        {
+          "label": "legislation",
+          "correct": true
+        },
+        {
+          "label": "cutlery",
+          "correct": false
+        },
+        {
+          "label": "barn",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/legislation"
+    },
+    {
+      "id": "referendum",
+      "word": "referendum",
+      "es": "referéndum",
+      "en": "a vote in which all the people in a country or area are asked to give their opinion about an important question",
+      "example": "The country held a referendum on independence.",
+      "translation": "El país celebró un referéndum sobre la independencia.",
+      "prompt": "Citizens will decide the issue in a ___ next month.",
+      "choices": [
+        {
+          "label": "referendum",
+          "correct": true
+        },
+        {
+          "label": "attic",
+          "correct": false
+        },
+        {
+          "label": "saucepan",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/referendum"
+    },
+    {
+      "id": "bureaucracy",
+      "word": "bureaucracy",
+      "es": "burocracia",
+      "en": "a system for controlling or managing a country, company or organization with many rules and officials",
+      "example": "We had to deal with a lot of bureaucracy to get the permit.",
+      "translation": "Tuvimos que lidiar con mucha burocracia para conseguir el permiso.",
+      "prompt": "Starting a business here involves a lot of ___.",
+      "choices": [
+        {
+          "label": "bureaucracy",
+          "correct": true
+        },
+        {
+          "label": "meadow",
+          "correct": false
+        },
+        {
+          "label": "sweater",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/bureaucracy"
+    },
+    {
+      "id": "regime",
+      "word": "regime",
+      "es": "régimen",
+      "en": "a particular government or a system or method of government",
+      "example": "The regime controlled the press for decades.",
+      "translation": "El régimen controló la prensa durante décadas.",
+      "prompt": "The country suffered under a military ___ for years.",
+      "choices": [
+        {
+          "label": "regime",
+          "correct": true
+        },
+        {
+          "label": "orchard",
+          "correct": false
+        },
+        {
+          "label": "blanket",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/regime"
+    },
+    {
+      "id": "propaganda",
+      "word": "propaganda",
+      "es": "propaganda",
+      "en": "information, ideas or images, often giving only one part of an argument, that are spread to influence people's opinions",
+      "example": "The posters were pure propaganda.",
+      "translation": "Los carteles eran pura propaganda.",
+      "prompt": "During the war, both sides used ___ to influence public opinion.",
+      "choices": [
+        {
+          "label": "propaganda",
+          "correct": true
+        },
+        {
+          "label": "cellar",
+          "correct": false
+        },
+        {
+          "label": "violin",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/propaganda"
+    },
+    {
+      "id": "unrest",
+      "word": "unrest",
+      "es": "malestar; disturbios",
+      "en": "public and sometimes violent protests against the government or fighting between groups",
+      "example": "The price rises caused widespread unrest.",
+      "translation": "La subida de precios causó un malestar generalizado.",
+      "prompt": "Rising prices led to widespread ___ across the country.",
+      "choices": [
+        {
+          "label": "unrest",
+          "correct": true
+        },
+        {
+          "label": "anchor",
+          "correct": false
+        },
+        {
+          "label": "bucket",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/unrest"
     }
   ]
 }
