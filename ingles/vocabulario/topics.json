@@ -924,6 +924,18 @@
       ]
     },
     {
+      "id": "poder",
+      "title": "El poder y la política",
+      "cards": [
+        "legislation",
+        "referendum",
+        "bureaucracy",
+        "regime",
+        "propaganda",
+        "unrest"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
