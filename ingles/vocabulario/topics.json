@@ -157,6 +157,18 @@
       ]
     },
     {
+      "id": "deporte",
+      "title": "El deporte y el juego",
+      "cards": [
+        "ball",
+        "game",
+        "play",
+        "player",
+        "run",
+        "swim"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
