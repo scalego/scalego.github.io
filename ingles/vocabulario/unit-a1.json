@@ -2,7 +2,7 @@
   "id": "unit-01-a1",
   "level": "A1",
   "topic": "Vocabulario A1 por temas",
-  "version": 11,
+  "version": 12,
   "cards": [
     {
       "id": "family",
@@ -1731,6 +1731,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/grass"
+    },
+    {
+      "id": "ball",
+      "word": "ball",
+      "es": "pelota; balón",
+      "en": "any object in the shape of a sphere, especially one used as a toy or in games",
+      "example": "The children are playing with a ball.",
+      "translation": "Los niños están jugando con una pelota.",
+      "prompt": "The dog is running after the ___.",
+      "choices": [
+        {
+          "label": "ball",
+          "correct": true
+        },
+        {
+          "label": "cloud",
+          "correct": false
+        },
+        {
+          "label": "mirror",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/ball"
+    },
+    {
+      "id": "game",
+      "word": "game",
+      "es": "juego; partido",
+      "en": "an entertaining activity or sport, especially one played by children",
+      "example": "The children are playing a game.",
+      "translation": "Los niños están jugando a un juego.",
+      "prompt": "Let's play a ___ after dinner.",
+      "choices": [
+        {
+          "label": "game",
+          "correct": true
+        },
+        {
+          "label": "wall",
+          "correct": false
+        },
+        {
+          "label": "sock",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/game"
+    },
+    {
+      "id": "play",
+      "word": "play",
+      "es": "jugar",
+      "en": "when you play, especially as a child, you spend time doing an enjoyable activity",
+      "example": "The children play in the park.",
+      "translation": "Los niños juegan en el parque.",
+      "prompt": "My children ___ in the garden every afternoon.",
+      "choices": [
+        {
+          "label": "play",
+          "correct": true
+        },
+        {
+          "label": "lamp",
+          "correct": false
+        },
+        {
+          "label": "bread",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/play"
+    },
+    {
+      "id": "player",
+      "word": "player",
+      "es": "jugador; jugadora",
+      "en": "someone who takes part in a game or sport",
+      "example": "He is a famous football player.",
+      "translation": "Es un famoso jugador de fútbol.",
+      "prompt": "Rafa Nadal is a famous tennis ___.",
+      "choices": [
+        {
+          "label": "player",
+          "correct": true
+        },
+        {
+          "label": "ladder",
+          "correct": false
+        },
+        {
+          "label": "onion",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/player"
+    },
+    {
+      "id": "run",
+      "word": "run",
+      "es": "correr",
+      "en": "to move along faster than walking",
+      "example": "I run in the park every morning.",
+      "translation": "Corro en el parque todas las mañanas.",
+      "prompt": "She likes to ___ in the mornings.",
+      "choices": [
+        {
+          "label": "run",
+          "correct": true
+        },
+        {
+          "label": "pillow",
+          "correct": false
+        },
+        {
+          "label": "rice",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/run"
+    },
+    {
+      "id": "swim",
+      "word": "swim",
+      "es": "nadar",
+      "en": "to move through water by moving the body or parts of the body",
+      "example": "We swim in the sea in summer.",
+      "translation": "Nadamos en el mar en verano.",
+      "prompt": "They ___ in the pool on Saturdays.",
+      "choices": [
+        {
+          "label": "swim",
+          "correct": true
+        },
+        {
+          "label": "chair",
+          "correct": false
+        },
+        {
+          "label": "salt",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/swim"
     }
   ]
 }
