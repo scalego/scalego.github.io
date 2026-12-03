@@ -330,6 +330,18 @@
       ]
     },
     {
+      "id": "familia",
+      "title": "La familia y los vecinos",
+      "cards": [
+        "aunt",
+        "cousin",
+        "grandparent",
+        "neighbour",
+        "married",
+        "born"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
