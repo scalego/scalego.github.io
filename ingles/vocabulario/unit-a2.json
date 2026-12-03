@@ -2,7 +2,7 @@
   "id": "unit-01-a2",
   "level": "A2",
   "topic": "Vocabulario A2 por temas",
-  "version": 12,
+  "version": 13,
   "cards": [
     {
       "id": "travel",
@@ -1731,6 +1731,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/climbing"
+    },
+    {
+      "id": "aunt",
+      "word": "aunt",
+      "es": "tía",
+      "en": "the sister of someone's father or mother, or the wife of someone's uncle",
+      "example": "My aunt lives in Valencia.",
+      "translation": "Mi tía vive en Valencia.",
+      "prompt": "My ___ is my mother's sister.",
+      "choices": [
+        {
+          "label": "aunt",
+          "correct": true
+        },
+        {
+          "label": "bridge",
+          "correct": false
+        },
+        {
+          "label": "basket",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/aunt"
+    },
+    {
+      "id": "cousin",
+      "word": "cousin",
+      "es": "primo; prima",
+      "en": "a child of a person's aunt or uncle",
+      "example": "My cousin and I are the same age.",
+      "translation": "Mi primo y yo tenemos la misma edad.",
+      "prompt": "My ___ is the son of my aunt and uncle.",
+      "choices": [
+        {
+          "label": "cousin",
+          "correct": true
+        },
+        {
+          "label": "pocket",
+          "correct": false
+        },
+        {
+          "label": "roof",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cousin"
+    },
+    {
+      "id": "grandparent",
+      "word": "grandparent",
+      "es": "abuelo; abuela",
+      "en": "the father or mother of a person's father or mother",
+      "example": "My grandparents live near the beach.",
+      "translation": "Mis abuelos viven cerca de la playa.",
+      "prompt": "My ___ was born in a small village.",
+      "choices": [
+        {
+          "label": "grandparent",
+          "correct": true
+        },
+        {
+          "label": "window",
+          "correct": false
+        },
+        {
+          "label": "market",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/grandparent"
+    },
+    {
+      "id": "neighbour",
+      "word": "neighbour",
+      "es": "vecino; vecina",
+      "en": "someone who lives very close to you",
+      "example": "Our neighbour has a very friendly dog.",
+      "translation": "Nuestro vecino tiene un perro muy amigable.",
+      "prompt": "Our ___ helps us with the garden.",
+      "choices": [
+        {
+          "label": "neighbour",
+          "correct": true
+        },
+        {
+          "label": "carpet",
+          "correct": false
+        },
+        {
+          "label": "engine",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/neighbour"
+    },
+    {
+      "id": "married",
+      "word": "married",
+      "es": "casado; casada",
+      "en": "having a wife or husband",
+      "example": "They are married and have two children.",
+      "translation": "Están casados y tienen dos hijos.",
+      "prompt": "My sister is ___ and lives in Seville.",
+      "choices": [
+        {
+          "label": "married",
+          "correct": true
+        },
+        {
+          "label": "garden",
+          "correct": false
+        },
+        {
+          "label": "pencil",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/married"
+    },
+    {
+      "id": "born",
+      "word": "born",
+      "es": "nacido; nacida",
+      "en": "to come out of a mother's body and start to exist",
+      "example": "I was born in Madrid.",
+      "translation": "Nací en Madrid.",
+      "prompt": "She was ___ in 1990.",
+      "choices": [
+        {
+          "label": "born",
+          "correct": true
+        },
+        {
+          "label": "bottle",
+          "correct": false
+        },
+        {
+          "label": "cloud",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/born"
     }
   ]
 }
