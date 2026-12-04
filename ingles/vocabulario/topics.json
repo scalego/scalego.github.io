@@ -503,6 +503,18 @@
       ]
     },
     {
+      "id": "tormentas",
+      "title": "Las tormentas y el tiempo",
+      "cards": [
+        "flood",
+        "forecast",
+        "lightning",
+        "breeze",
+        "humid",
+        "freeze"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
