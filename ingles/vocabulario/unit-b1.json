@@ -2,7 +2,7 @@
   "id": "unit-01-b1",
   "level": "B1",
   "topic": "Vocabulario B1 por temas",
-  "version": 12,
+  "version": 13,
   "cards": [
     {
       "id": "achieve",
@@ -1731,6 +1731,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/law"
+    },
+    {
+      "id": "flood",
+      "word": "flood",
+      "es": "inundar",
+      "en": "to cause to fill or become covered with water, especially in a way that causes problems",
+      "example": "The river flooded the village after the storm.",
+      "translation": "El río inundó el pueblo después de la tormenta.",
+      "prompt": "Heavy rain can ___ the streets in autumn.",
+      "choices": [
+        {
+          "label": "flood",
+          "correct": true
+        },
+        {
+          "label": "shelf",
+          "correct": false
+        },
+        {
+          "label": "button",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/flood"
+    },
+    {
+      "id": "forecast",
+      "word": "forecast",
+      "es": "pronóstico",
+      "en": "a statement of what is judged likely to happen in the future, especially about the weather",
+      "example": "The forecast says it will rain tomorrow.",
+      "translation": "El pronóstico dice que mañana lloverá.",
+      "prompt": "According to the weather ___, it will snow tonight.",
+      "choices": [
+        {
+          "label": "forecast",
+          "correct": true
+        },
+        {
+          "label": "curtain",
+          "correct": false
+        },
+        {
+          "label": "elbow",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/forecast"
+    },
+    {
+      "id": "lightning",
+      "word": "lightning",
+      "es": "relámpago",
+      "en": "a flash of bright light in the sky that is produced by electricity",
+      "example": "The lightning lit up the whole sky.",
+      "translation": "El relámpago iluminó todo el cielo.",
+      "prompt": "We saw a flash of ___ during the storm.",
+      "choices": [
+        {
+          "label": "lightning",
+          "correct": true
+        },
+        {
+          "label": "pillow",
+          "correct": false
+        },
+        {
+          "label": "garlic",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/lightning"
+    },
+    {
+      "id": "breeze",
+      "word": "breeze",
+      "es": "brisa",
+      "en": "a light and pleasant wind",
+      "example": "A soft breeze came from the sea.",
+      "translation": "Una brisa suave venía del mar.",
+      "prompt": "A cool ___ makes summer evenings pleasant.",
+      "choices": [
+        {
+          "label": "breeze",
+          "correct": true
+        },
+        {
+          "label": "hammer",
+          "correct": false
+        },
+        {
+          "label": "apron",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/breeze"
+    },
+    {
+      "id": "humid",
+      "word": "humid",
+      "es": "húmedo",
+      "en": "(of air and weather conditions) containing extremely small drops of water in the air",
+      "example": "The weather is hot and humid today.",
+      "translation": "Hoy hace un tiempo caluroso y húmedo.",
+      "prompt": "The jungle is very ___, so we drank a lot of water.",
+      "choices": [
+        {
+          "label": "humid",
+          "correct": true
+        },
+        {
+          "label": "narrow",
+          "correct": false
+        },
+        {
+          "label": "polite",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/humid"
+    },
+    {
+      "id": "freeze",
+      "word": "freeze",
+      "es": "helarse; congelarse",
+      "en": "if something freezes, its temperature goes below 0°C and it becomes hard or turns to ice",
+      "example": "The lake freezes in winter.",
+      "translation": "El lago se hiela en invierno.",
+      "prompt": "Water can ___ when the temperature falls below zero.",
+      "choices": [
+        {
+          "label": "freeze",
+          "correct": true
+        },
+        {
+          "label": "whisper",
+          "correct": false
+        },
+        {
+          "label": "apologise",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/freeze"
     }
   ]
 }
