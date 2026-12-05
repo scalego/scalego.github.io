@@ -2,7 +2,7 @@
   "id": "work-planning-b2",
   "level": "B2",
   "topic": "Vocabulario B2 por temas",
-  "version": 12,
+  "version": 13,
   "cards": [
     {
       "id": "deadline",
@@ -1731,6 +1731,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/endangered"
+    },
+    {
+      "id": "relieved",
+      "word": "relieved",
+      "es": "aliviado; aliviada",
+      "en": "happy that something unpleasant has not happened or has ended",
+      "example": "She was relieved when the exam ended.",
+      "translation": "Se sintió aliviada cuando terminó el examen.",
+      "prompt": "We were ___ to hear that everyone was safe.",
+      "choices": [
+        {
+          "label": "relieved",
+          "correct": true
+        },
+        {
+          "label": "wooden",
+          "correct": false
+        },
+        {
+          "label": "salty",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/relieved"
+    },
+    {
+      "id": "furious",
+      "word": "furious",
+      "es": "furioso; furiosa",
+      "en": "extremely angry",
+      "example": "He was furious when he saw the broken window.",
+      "translation": "Se puso furioso cuando vio la ventana rota.",
+      "prompt": "My neighbour was ___ about the noise last night.",
+      "choices": [
+        {
+          "label": "furious",
+          "correct": true
+        },
+        {
+          "label": "hollow",
+          "correct": false
+        },
+        {
+          "label": "ripe",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/furious"
+    },
+    {
+      "id": "thrilled",
+      "word": "thrilled",
+      "es": "entusiasmado; emocionado",
+      "en": "extremely happy about something",
+      "example": "They were thrilled with the good news.",
+      "translation": "Estaban entusiasmados con la buena noticia.",
+      "prompt": "She was ___ when she got the job.",
+      "choices": [
+        {
+          "label": "thrilled",
+          "correct": true
+        },
+        {
+          "label": "steep",
+          "correct": false
+        },
+        {
+          "label": "messy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/thrilled"
+    },
+    {
+      "id": "astonished",
+      "word": "astonished",
+      "es": "asombrado; asombrada",
+      "en": "very surprised",
+      "example": "I was astonished by the price of the house.",
+      "translation": "Me quedé asombrado por el precio de la casa.",
+      "prompt": "We were ___ to see how much the town had changed.",
+      "choices": [
+        {
+          "label": "astonished",
+          "correct": true
+        },
+        {
+          "label": "plastic",
+          "correct": false
+        },
+        {
+          "label": "sour",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/astonished"
+    },
+    {
+      "id": "irritated",
+      "word": "irritated",
+      "es": "irritado; molesto",
+      "en": "annoyed",
+      "example": "He gets irritated when people arrive late.",
+      "translation": "Se irrita cuando la gente llega tarde.",
+      "prompt": "She felt ___ after waiting for an hour.",
+      "choices": [
+        {
+          "label": "irritated",
+          "correct": true
+        },
+        {
+          "label": "frozen",
+          "correct": false
+        },
+        {
+          "label": "loud",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/irritated"
+    },
+    {
+      "id": "eager",
+      "word": "eager",
+      "es": "deseoso; impaciente",
+      "en": "wanting very much to do or have something",
+      "example": "The kids are eager to open their presents.",
+      "translation": "Los niños están deseosos de abrir sus regalos.",
+      "prompt": "The students were ___ to know their exam results.",
+      "choices": [
+        {
+          "label": "eager",
+          "correct": true
+        },
+        {
+          "label": "empty",
+          "correct": false
+        },
+        {
+          "label": "rough",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/eager"
     }
   ]
 }
