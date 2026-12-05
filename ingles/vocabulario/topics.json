@@ -676,6 +676,18 @@
       ]
     },
     {
+      "id": "emociones",
+      "title": "Las emociones fuertes",
+      "cards": [
+        "relieved",
+        "furious",
+        "thrilled",
+        "astonished",
+        "irritated",
+        "eager"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
