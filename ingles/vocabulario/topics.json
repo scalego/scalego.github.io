@@ -836,6 +836,18 @@
       ]
     },
     {
+      "id": "caracter",
+      "title": "El carácter y la personalidad",
+      "cards": [
+        "sincere",
+        "naive",
+        "grumpy",
+        "trustworthy",
+        "inconsiderate",
+        "insensitive"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
