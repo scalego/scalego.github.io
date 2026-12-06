@@ -2,7 +2,7 @@
   "id": "work-decisions-c1",
   "level": "C1",
   "topic": "Trabajo y decisiones",
-  "version": 12,
+  "version": 13,
   "cards": [
     {
       "id": "setback",
@@ -1563,6 +1563,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/negotiation"
+    },
+    {
+      "id": "sincere",
+      "word": "sincere",
+      "es": "sincero; sincera",
+      "en": "not pretending or lying; honest",
+      "example": "Her apology sounded sincere, so we accepted it.",
+      "translation": "Su disculpa sonó sincera, así que la aceptamos.",
+      "prompt": "Her apology sounded ___, so we accepted it.",
+      "choices": [
+        {
+          "label": "sincere",
+          "correct": true
+        },
+        {
+          "label": "sympathy",
+          "correct": false
+        },
+        {
+          "label": "courage",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/sincere"
+    },
+    {
+      "id": "naive",
+      "word": "naive",
+      "es": "ingenuo; ingenua",
+      "en": "too willing to believe that people are good or tell the truth",
+      "example": "It was naive of him to trust a stranger with his savings.",
+      "translation": "Fue ingenuo por su parte confiar sus ahorros a un desconocido.",
+      "prompt": "It was ___ of him to trust a stranger with his savings.",
+      "choices": [
+        {
+          "label": "naive",
+          "correct": true
+        },
+        {
+          "label": "caution",
+          "correct": false
+        },
+        {
+          "label": "silence",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/naive"
+    },
+    {
+      "id": "grumpy",
+      "word": "grumpy",
+      "es": "gruñón; gruñona; malhumorado",
+      "en": "easily annoyed and often complaining",
+      "example": "My neighbour gets grumpy when he wakes up early.",
+      "translation": "Mi vecino se pone gruñón cuando se despierta temprano.",
+      "prompt": "My neighbour gets ___ when he wakes up early.",
+      "choices": [
+        {
+          "label": "grumpy",
+          "correct": true
+        },
+        {
+          "label": "hunger",
+          "correct": false
+        },
+        {
+          "label": "traffic",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/grumpy"
+    },
+    {
+      "id": "trustworthy",
+      "word": "trustworthy",
+      "es": "digno de confianza; fiable",
+      "en": "able to be trusted",
+      "example": "We need a trustworthy person to look after the shop.",
+      "translation": "Necesitamos una persona de confianza para cuidar la tienda.",
+      "prompt": "We need a ___ person to look after the shop.",
+      "choices": [
+        {
+          "label": "trustworthy",
+          "correct": true
+        },
+        {
+          "label": "baggage",
+          "correct": false
+        },
+        {
+          "label": "wildlife",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/trustworthy"
+    },
+    {
+      "id": "inconsiderate",
+      "word": "inconsiderate",
+      "es": "desconsiderado; desconsiderada",
+      "en": "not thinking or worrying about other people or their feelings",
+      "example": "It is inconsiderate to play loud music at three in the morning.",
+      "translation": "Es de desconsiderados poner música alta a las tres de la madrugada.",
+      "prompt": "It is ___ to play loud music at three in the morning.",
+      "choices": [
+        {
+          "label": "inconsiderate",
+          "correct": true
+        },
+        {
+          "label": "volume",
+          "correct": false
+        },
+        {
+          "label": "rhythm",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/inconsiderate"
+    },
+    {
+      "id": "insensitive",
+      "word": "insensitive",
+      "es": "insensible; poco sensible",
+      "en": "not feeling or showing sympathy for other people's feelings",
+      "example": "His insensitive comment about her appearance upset everyone.",
+      "translation": "Su comentario insensible sobre su aspecto molestó a todos.",
+      "prompt": "His ___ comment about her appearance upset everyone.",
+      "choices": [
+        {
+          "label": "insensitive",
+          "correct": true
+        },
+        {
+          "label": "velvet",
+          "correct": false
+        },
+        {
+          "label": "moisture",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/insensitive"
     }
   ]
 }
