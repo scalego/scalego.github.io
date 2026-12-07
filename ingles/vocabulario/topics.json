@@ -996,6 +996,18 @@
       ]
     },
     {
+      "id": "opiniones",
+      "title": "Las opiniones y las actitudes",
+      "cards": [
+        "consensus",
+        "bias",
+        "stance",
+        "skeptical",
+        "cynical",
+        "indifferent"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
