@@ -2,7 +2,7 @@
   "id": "unit-01-c2",
   "level": "C2",
   "topic": "Expresión avanzada",
-  "version": 11,
+  "version": 12,
   "cards": [
     {
       "id": "ubiquitous",
@@ -1563,6 +1563,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/unrest"
+    },
+    {
+      "id": "consensus",
+      "word": "consensus",
+      "es": "consenso",
+      "en": "a generally accepted opinion or decision among a group of people",
+      "example": "After hours of debate, the committee finally reached a consensus.",
+      "translation": "Tras horas de debate, el comité por fin llegó a un consenso.",
+      "prompt": "After hours of debate, the committee finally reached a ___.",
+      "choices": [
+        {
+          "label": "consensus",
+          "correct": true
+        },
+        {
+          "label": "fog",
+          "correct": false
+        },
+        {
+          "label": "gravel",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/consensus"
+    },
+    {
+      "id": "bias",
+      "word": "bias",
+      "es": "sesgo; parcialidad",
+      "en": "unfair support of or opposition to something because of personal opinions",
+      "example": "The report showed a clear bias against younger workers.",
+      "translation": "El informe mostró un claro sesgo contra los trabajadores más jóvenes.",
+      "prompt": "The report showed a clear ___ against younger workers.",
+      "choices": [
+        {
+          "label": "bias",
+          "correct": true
+        },
+        {
+          "label": "zipper",
+          "correct": false
+        },
+        {
+          "label": "mercy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/bias"
+    },
+    {
+      "id": "stance",
+      "word": "stance",
+      "es": "postura; posición",
+      "en": "a way of thinking about something, especially a publicly stated opinion",
+      "example": "The mayor took a firm stance on affordable housing.",
+      "translation": "La alcaldesa adoptó una postura firme sobre la vivienda asequible.",
+      "prompt": "The mayor took a firm ___ on affordable housing.",
+      "choices": [
+        {
+          "label": "stance",
+          "correct": true
+        },
+        {
+          "label": "stapler",
+          "correct": false
+        },
+        {
+          "label": "ointment",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/stance"
+    },
+    {
+      "id": "skeptical",
+      "word": "skeptical",
+      "es": "escéptico; escéptica",
+      "en": "doubting that something is true or useful",
+      "example": "She was skeptical about the company's promises.",
+      "translation": "Ella se mostraba escéptica ante las promesas de la empresa.",
+      "prompt": "She was ___ about the company's promises.",
+      "choices": [
+        {
+          "label": "skeptical",
+          "correct": true
+        },
+        {
+          "label": "asphalt",
+          "correct": false
+        },
+        {
+          "label": "vinegar",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/skeptical"
+    },
+    {
+      "id": "cynical",
+      "word": "cynical",
+      "es": "cínico; cínica",
+      "en": "believing that people only act in their own interest",
+      "example": "He has become cynical about politics after years of broken promises.",
+      "translation": "Se ha vuelto cínico con la política tras años de promesas incumplidas.",
+      "prompt": "He has become ___ about politics after years of broken promises.",
+      "choices": [
+        {
+          "label": "cynical",
+          "correct": true
+        },
+        {
+          "label": "linen",
+          "correct": false
+        },
+        {
+          "label": "mercury",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cynical"
+    },
+    {
+      "id": "indifferent",
+      "word": "indifferent",
+      "es": "indiferente",
+      "en": "not interested in or not caring about something or someone",
+      "example": "The audience seemed indifferent to the speaker's jokes.",
+      "translation": "El público parecía indiferente a los chistes del orador.",
+      "prompt": "The audience seemed ___ to the speaker's jokes.",
+      "choices": [
+        {
+          "label": "indifferent",
+          "correct": true
+        },
+        {
+          "label": "ivory",
+          "correct": false
+        },
+        {
+          "label": "sulfur",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/indifferent"
     }
   ]
 }
