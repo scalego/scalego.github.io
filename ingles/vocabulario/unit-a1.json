@@ -2,7 +2,7 @@
   "id": "unit-01-a1",
   "level": "A1",
   "topic": "Vocabulario A1 por temas",
-  "version": 12,
+  "version": 13,
   "cards": [
     {
       "id": "family",
@@ -1875,6 +1875,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/swim"
+    },
+    {
+      "id": "cheese",
+      "word": "cheese",
+      "es": "queso",
+      "en": "a food made from milk that can be firm or soft",
+      "example": "I like cheese on my bread.",
+      "translation": "Me gusta el queso en el pan.",
+      "prompt": "I like ___ on my bread.",
+      "choices": [
+        {
+          "label": "cheese",
+          "correct": true
+        },
+        {
+          "label": "cider",
+          "correct": false
+        },
+        {
+          "label": "lemonade",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cheese"
+    },
+    {
+      "id": "meat",
+      "word": "meat",
+      "es": "carne",
+      "en": "the flesh of an animal when it is used for food",
+      "example": "My grandfather does not eat meat.",
+      "translation": "Mi abuelo no come carne.",
+      "prompt": "My grandfather does not eat ___.",
+      "choices": [
+        {
+          "label": "meat",
+          "correct": true
+        },
+        {
+          "label": "milkshake",
+          "correct": false
+        },
+        {
+          "label": "ink",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/meat"
+    },
+    {
+      "id": "butter",
+      "word": "butter",
+      "es": "mantequilla",
+      "en": "a pale yellow solid food made from cream, spread on bread",
+      "example": "She put butter on the hot toast.",
+      "translation": "Ella puso mantequilla en la tostada caliente.",
+      "prompt": "She put ___ on the hot toast.",
+      "choices": [
+        {
+          "label": "butter",
+          "correct": true
+        },
+        {
+          "label": "glue",
+          "correct": false
+        },
+        {
+          "label": "perfume",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/butter"
+    },
+    {
+      "id": "chocolate",
+      "word": "chocolate",
+      "es": "chocolate",
+      "en": "a sweet, usually brown food made from cacao seeds",
+      "example": "The children want chocolate for dessert.",
+      "translation": "Los niños quieren chocolate de postre.",
+      "prompt": "The children want ___ for dessert.",
+      "choices": [
+        {
+          "label": "chocolate",
+          "correct": true
+        },
+        {
+          "label": "mustard",
+          "correct": false
+        },
+        {
+          "label": "ketchup",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/chocolate"
+    },
+    {
+      "id": "pizza",
+      "word": "pizza",
+      "es": "pizza",
+      "en": "a large circle of flat bread baked with cheese and tomatoes",
+      "example": "We ordered a pizza for dinner.",
+      "translation": "Pedimos una pizza para cenar.",
+      "prompt": "We ordered a ___ for dinner.",
+      "choices": [
+        {
+          "label": "pizza",
+          "correct": true
+        },
+        {
+          "label": "helmet",
+          "correct": false
+        },
+        {
+          "label": "scissors",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pizza"
+    },
+    {
+      "id": "cake",
+      "word": "cake",
+      "es": "tarta; pastel",
+      "en": "a sweet food made with flour, eggs, fat, and sugar",
+      "example": "Her mother made a cake for her birthday.",
+      "translation": "Su madre hizo una tarta para su cumpleaños.",
+      "prompt": "Her mother made a ___ for her birthday.",
+      "choices": [
+        {
+          "label": "cake",
+          "correct": true
+        },
+        {
+          "label": "mud",
+          "correct": false
+        },
+        {
+          "label": "smoke",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cake"
     }
   ]
 }
