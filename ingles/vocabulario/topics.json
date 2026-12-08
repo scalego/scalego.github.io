@@ -169,6 +169,18 @@
       ]
     },
     {
+      "id": "comida2",
+      "title": "Más comida",
+      "cards": [
+        "cheese",
+        "meat",
+        "butter",
+        "chocolate",
+        "pizza",
+        "cake"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
