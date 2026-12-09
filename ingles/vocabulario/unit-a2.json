@@ -2,7 +2,7 @@
   "id": "unit-01-a2",
   "level": "A2",
   "topic": "Vocabulario A2 por temas",
-  "version": 13,
+  "version": 14,
   "cards": [
     {
       "id": "travel",
@@ -1875,6 +1875,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/born"
+    },
+    {
+      "id": "shampoo",
+      "word": "shampoo",
+      "es": "champú",
+      "en": "a liquid used for washing hair",
+      "example": "She washes her hair with shampoo.",
+      "translation": "Ella se lava el pelo con champú.",
+      "prompt": "She washes her hair with ___.",
+      "choices": [
+        {
+          "label": "shampoo",
+          "correct": true
+        },
+        {
+          "label": "plum",
+          "correct": false
+        },
+        {
+          "label": "cocoa",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/shampoo"
+    },
+    {
+      "id": "soap",
+      "word": "soap",
+      "es": "jabón",
+      "en": "a substance used for washing the body",
+      "example": "There is no soap in the bathroom.",
+      "translation": "No hay jabón en el baño.",
+      "prompt": "There is no ___ in the bathroom.",
+      "choices": [
+        {
+          "label": "soap",
+          "correct": true
+        },
+        {
+          "label": "charcoal",
+          "correct": false
+        },
+        {
+          "label": "spinach",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/soap"
+    },
+    {
+      "id": "toothbrush",
+      "word": "toothbrush",
+      "es": "cepillo de dientes",
+      "en": "a small brush used to clean your teeth",
+      "example": "She cleans her teeth with a toothbrush.",
+      "translation": "Ella se limpia los dientes con un cepillo de dientes.",
+      "prompt": "She cleans her teeth with a ___.",
+      "choices": [
+        {
+          "label": "toothbrush",
+          "correct": true
+        },
+        {
+          "label": "spatula",
+          "correct": false
+        },
+        {
+          "label": "rake",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/toothbrush"
+    },
+    {
+      "id": "towel",
+      "word": "towel",
+      "es": "toalla",
+      "en": "a piece of cloth used for drying something wet",
+      "example": "Dry your hands with this towel.",
+      "translation": "Sécate las manos con esta toalla.",
+      "prompt": "Dry your hands with this ___.",
+      "choices": [
+        {
+          "label": "towel",
+          "correct": true
+        },
+        {
+          "label": "sandpaper",
+          "correct": false
+        },
+        {
+          "label": "brick",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/towel"
+    },
+    {
+      "id": "brush",
+      "word": "brush",
+      "es": "cepillo",
+      "en": "an object with short stiff hairs used for cleaning or arranging",
+      "example": "She uses a brush to clean her shoes.",
+      "translation": "Ella usa un cepillo para limpiar sus zapatos.",
+      "prompt": "She uses a ___ to clean her shoes.",
+      "choices": [
+        {
+          "label": "brush",
+          "correct": true
+        },
+        {
+          "label": "flute",
+          "correct": false
+        },
+        {
+          "label": "magnet",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/brush"
+    },
+    {
+      "id": "comb",
+      "word": "comb",
+      "es": "peine",
+      "en": "a flat object with narrow teeth used to arrange hair",
+      "example": "He runs a comb through his hair.",
+      "translation": "Él se pasa un peine por el pelo.",
+      "prompt": "He runs a ___ through his hair.",
+      "choices": [
+        {
+          "label": "comb",
+          "correct": true
+        },
+        {
+          "label": "sword",
+          "correct": false
+        },
+        {
+          "label": "rope",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/comb"
     }
   ]
 }
