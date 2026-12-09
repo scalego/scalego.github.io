@@ -354,6 +354,18 @@
       ]
     },
     {
+      "id": "higiene",
+      "title": "El baño y la higiene",
+      "cards": [
+        "shampoo",
+        "soap",
+        "toothbrush",
+        "towel",
+        "brush",
+        "comb"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
