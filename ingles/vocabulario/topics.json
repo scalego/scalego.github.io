@@ -539,6 +539,18 @@
       ]
     },
     {
+      "id": "mercado",
+      "title": "En el mercado",
+      "cards": [
+        "cucumber",
+        "lettuce",
+        "peas",
+        "flour",
+        "salmon",
+        "tuna"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
