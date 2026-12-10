@@ -2,7 +2,7 @@
   "id": "unit-01-b1",
   "level": "B1",
   "topic": "Vocabulario B1 por temas",
-  "version": 13,
+  "version": 14,
   "cards": [
     {
       "id": "achieve",
@@ -1875,6 +1875,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/freeze"
+    },
+    {
+      "id": "cucumber",
+      "word": "cucumber",
+      "es": "pepino",
+      "en": "a long, thin green vegetable usually eaten uncooked in salads",
+      "example": "She cut the cucumber into thin slices for the salad.",
+      "translation": "Ella cortó el pepino en rodajas finas para la ensalada.",
+      "prompt": "She cut the ___ into thin slices for the salad.",
+      "choices": [
+        {
+          "label": "cucumber",
+          "correct": true
+        },
+        {
+          "label": "marble",
+          "correct": false
+        },
+        {
+          "label": "cardboard",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cucumber"
+    },
+    {
+      "id": "lettuce",
+      "word": "lettuce",
+      "es": "lechuga",
+      "en": "a plant with large green leaves eaten uncooked in salads",
+      "example": "This lettuce is fresh from the garden.",
+      "translation": "Esta lechuga es fresca, del huerto.",
+      "prompt": "This ___ is fresh from the garden.",
+      "choices": [
+        {
+          "label": "lettuce",
+          "correct": true
+        },
+        {
+          "label": "microphone",
+          "correct": false
+        },
+        {
+          "label": "rocket",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/lettuce"
+    },
+    {
+      "id": "peas",
+      "word": "peas",
+      "es": "guisantes",
+      "en": "small round green seeds eaten as a vegetable",
+      "example": "The children never want to eat their peas.",
+      "translation": "Los niños nunca quieren comerse los guisantes.",
+      "prompt": "The children never want to eat their ___.",
+      "choices": [
+        {
+          "label": "peas",
+          "correct": true
+        },
+        {
+          "label": "slippers",
+          "correct": false
+        },
+        {
+          "label": "napkins",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/peas"
+    },
+    {
+      "id": "flour",
+      "word": "flour",
+      "es": "harina",
+      "en": "powder made from grain, used for making bread and cakes",
+      "example": "You need flour to make bread.",
+      "translation": "Necesitas harina para hacer pan.",
+      "prompt": "You need ___ to make bread.",
+      "choices": [
+        {
+          "label": "flour",
+          "correct": true
+        },
+        {
+          "label": "confetti",
+          "correct": false
+        },
+        {
+          "label": "glitter",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/flour"
+    },
+    {
+      "id": "salmon",
+      "word": "salmon",
+      "es": "salmón",
+      "en": "a medium-sized silver-coloured fish eaten as food",
+      "example": "We had grilled salmon with potatoes for lunch.",
+      "translation": "Comimos salmón a la plancha con patatas.",
+      "prompt": "We had grilled ___ with potatoes for lunch.",
+      "choices": [
+        {
+          "label": "salmon",
+          "correct": true
+        },
+        {
+          "label": "rubber",
+          "correct": false
+        },
+        {
+          "label": "plywood",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/salmon"
+    },
+    {
+      "id": "tuna",
+      "word": "tuna",
+      "es": "atún",
+      "en": "a large fish that lives in warm seas, eaten as food",
+      "example": "The tuna sandwich was delicious.",
+      "translation": "El sándwich de atún estaba delicioso.",
+      "prompt": "The ___ sandwich was delicious.",
+      "choices": [
+        {
+          "label": "tuna",
+          "correct": true
+        },
+        {
+          "label": "denim",
+          "correct": false
+        },
+        {
+          "label": "copper",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/tuna"
     }
   ]
 }
