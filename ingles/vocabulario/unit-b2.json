@@ -2,7 +2,7 @@
   "id": "work-planning-b2",
   "level": "B2",
   "topic": "Vocabulario B2 por temas",
-  "version": 13,
+  "version": 14,
   "cards": [
     {
       "id": "deadline",
@@ -1875,6 +1875,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/eager"
+    },
+    {
+      "id": "stubborn",
+      "word": "stubborn",
+      "es": "terco; testarudo",
+      "en": "determined to do what you want and refusing to change",
+      "example": "My grandfather is too stubborn to ask for help.",
+      "translation": "Mi abuelo es demasiado terco para pedir ayuda.",
+      "prompt": "My grandfather is too ___ to ask for help.",
+      "choices": [
+        {
+          "label": "stubborn",
+          "correct": true
+        },
+        {
+          "label": "onyx",
+          "correct": false
+        },
+        {
+          "label": "topaz",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/stubborn"
+    },
+    {
+      "id": "greedy",
+      "word": "greedy",
+      "es": "codicioso; avaricioso",
+      "en": "wanting a lot more food, money, etc. than you need",
+      "example": "The greedy child took all the biscuits.",
+      "translation": "El niño codicioso cogió todas las galletas.",
+      "prompt": "The ___ child took all the biscuits.",
+      "choices": [
+        {
+          "label": "greedy",
+          "correct": true
+        },
+        {
+          "label": "cobalt",
+          "correct": false
+        },
+        {
+          "label": "nickel",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/greedy"
+    },
+    {
+      "id": "arrogant",
+      "word": "arrogant",
+      "es": "arrogante; prepotente",
+      "en": "unpleasantly proud, behaving as if you know more than others",
+      "example": "He sounds arrogant when he talks about his success.",
+      "translation": "Suena arrogante cuando habla de su éxito.",
+      "prompt": "He sounds ___ when he talks about his success.",
+      "choices": [
+        {
+          "label": "arrogant",
+          "correct": true
+        },
+        {
+          "label": "chalk",
+          "correct": false
+        },
+        {
+          "label": "porcelain",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/arrogant"
+    },
+    {
+      "id": "loyal",
+      "word": "loyal",
+      "es": "leal; fiel",
+      "en": "firm and not changing in your friendship or support",
+      "example": "She is a loyal friend who never lets you down.",
+      "translation": "Es una amiga leal que nunca te falla.",
+      "prompt": "She is a ___ friend who never lets you down.",
+      "choices": [
+        {
+          "label": "loyal",
+          "correct": true
+        },
+        {
+          "label": "plaster",
+          "correct": false
+        },
+        {
+          "label": "yarn",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/loyal"
+    },
+    {
+      "id": "witty",
+      "word": "witty",
+      "es": "ingenioso; ocurrente",
+      "en": "using words in a clever and funny way",
+      "example": "His witty comments made everyone laugh.",
+      "translation": "Sus comentarios ingeniosos hicieron reír a todos.",
+      "prompt": "His ___ comments made everyone laugh.",
+      "choices": [
+        {
+          "label": "witty",
+          "correct": true
+        },
+        {
+          "label": "woollen",
+          "correct": false
+        },
+        {
+          "label": "brass",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/witty"
+    },
+    {
+      "id": "thoughtful",
+      "word": "thoughtful",
+      "es": "reflexivo; pensativo",
+      "en": "carefully considering things",
+      "example": "She gave a thoughtful answer to the difficult question.",
+      "translation": "Ella dio una respuesta reflexiva a la pregunta difícil.",
+      "prompt": "She gave a ___ answer to the difficult question.",
+      "choices": [
+        {
+          "label": "thoughtful",
+          "correct": true
+        },
+        {
+          "label": "chrome",
+          "correct": false
+        },
+        {
+          "label": "satin",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/thoughtful"
     }
   ]
 }
