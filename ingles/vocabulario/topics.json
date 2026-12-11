@@ -724,6 +724,18 @@
       ]
     },
     {
+      "id": "cualidades",
+      "title": "Cualidades y defectos",
+      "cards": [
+        "stubborn",
+        "greedy",
+        "arrogant",
+        "loyal",
+        "witty",
+        "thoughtful"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
