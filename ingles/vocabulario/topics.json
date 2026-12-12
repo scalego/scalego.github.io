@@ -896,6 +896,18 @@
       ]
     },
     {
+      "id": "descripcion",
+      "title": "Describir y valorar",
+      "cards": [
+        "vague",
+        "tedious",
+        "harsh",
+        "drastic",
+        "voluntary",
+        "reluctant"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
