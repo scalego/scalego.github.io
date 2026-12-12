@@ -2,7 +2,7 @@
   "id": "work-decisions-c1",
   "level": "C1",
   "topic": "Trabajo y decisiones",
-  "version": 13,
+  "version": 14,
   "cards": [
     {
       "id": "setback",
@@ -1707,6 +1707,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/insensitive"
+    },
+    {
+      "id": "vague",
+      "word": "vague",
+      "es": "vago; impreciso",
+      "en": "not clearly expressed, known, described, or decided",
+      "example": "The instructions were too vague to follow.",
+      "translation": "Las instrucciones eran demasiado vagas para seguirlas.",
+      "prompt": "The instructions were too ___ to follow.",
+      "choices": [
+        {
+          "label": "vague",
+          "correct": true
+        },
+        {
+          "label": "aluminium",
+          "correct": false
+        },
+        {
+          "label": "cedar",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/vague"
+    },
+    {
+      "id": "tedious",
+      "word": "tedious",
+      "es": "tedioso; aburrido",
+      "en": "boring",
+      "example": "Filling in these forms is a tedious task.",
+      "translation": "Rellenar estos formularios es una tarea tediosa.",
+      "prompt": "Filling in these forms is a ___ task.",
+      "choices": [
+        {
+          "label": "tedious",
+          "correct": true
+        },
+        {
+          "label": "walnut",
+          "correct": false
+        },
+        {
+          "label": "mahogany",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/tedious"
+    },
+    {
+      "id": "harsh",
+      "word": "harsh",
+      "es": "duro; severo",
+      "en": "unkind, cruel, or more severe than is necessary",
+      "example": "The judge gave him a harsh punishment.",
+      "translation": "El juez le dio un castigo muy duro.",
+      "prompt": "The judge gave him a ___ punishment.",
+      "choices": [
+        {
+          "label": "harsh",
+          "correct": true
+        },
+        {
+          "label": "bronze",
+          "correct": false
+        },
+        {
+          "label": "pewter",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/harsh"
+    },
+    {
+      "id": "drastic",
+      "word": "drastic",
+      "es": "drástico; radical",
+      "en": "severe and sudden, or having very noticeable effects",
+      "example": "The company took drastic measures to survive.",
+      "translation": "La empresa tomó medidas drásticas para sobrevivir.",
+      "prompt": "The company took ___ measures to survive.",
+      "choices": [
+        {
+          "label": "drastic",
+          "correct": true
+        },
+        {
+          "label": "silk",
+          "correct": false
+        },
+        {
+          "label": "plaid",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/drastic"
+    },
+    {
+      "id": "voluntary",
+      "word": "voluntary",
+      "es": "voluntario; voluntaria",
+      "en": "done willingly, without being forced or paid",
+      "example": "She does voluntary work at the hospital on Saturdays.",
+      "translation": "Ella hace trabajo voluntario en el hospital los sábados.",
+      "prompt": "She does ___ work at the hospital on Saturdays.",
+      "choices": [
+        {
+          "label": "voluntary",
+          "correct": true
+        },
+        {
+          "label": "flannel",
+          "correct": false
+        },
+        {
+          "label": "corduroy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/voluntary"
+    },
+    {
+      "id": "reluctant",
+      "word": "reluctant",
+      "es": "poco dispuesto; reticente",
+      "en": "not willing to do something and therefore slow to do it",
+      "example": "He was reluctant to change his routine.",
+      "translation": "Se mostraba reacio a cambiar su rutina.",
+      "prompt": "He was ___ to change his routine.",
+      "choices": [
+        {
+          "label": "reluctant",
+          "correct": true
+        },
+        {
+          "label": "zinc",
+          "correct": false
+        },
+        {
+          "label": "suede",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/reluctant"
     }
   ]
-}
+        }
