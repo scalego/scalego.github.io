@@ -2,7 +2,7 @@
   "id": "unit-01-c2",
   "level": "C2",
   "topic": "Expresión avanzada",
-  "version": 12,
+  "version": 13,
   "cards": [
     {
       "id": "ubiquitous",
@@ -1707,6 +1707,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/indifferent"
+    },
+    {
+      "id": "testify",
+      "word": "testify",
+      "es": "declarar; testificar",
+      "en": "to speak seriously about something, especially in a law court",
+      "example": "Two neighbours will testify at the trial next week.",
+      "translation": "Dos vecinos declararán en el juicio la semana que viene.",
+      "prompt": "Two neighbours will ___ at the trial next week.",
+      "choices": [
+        {
+          "label": "testify",
+          "correct": true
+        },
+        {
+          "label": "basalt",
+          "correct": false
+        },
+        {
+          "label": "obsidian",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/testify"
+    },
+    {
+      "id": "convict",
+      "word": "convict",
+      "es": "declarar culpable",
+      "en": "to decide officially in a law court that someone is guilty",
+      "example": "The court convicted the former director of stealing public money.",
+      "translation": "El tribunal declaró culpable al exdirector de robar dinero público.",
+      "prompt": "The court ___ the former director of stealing public money.",
+      "choices": [
+        {
+          "label": "convict",
+          "correct": true
+        },
+        {
+          "label": "limestone",
+          "correct": false
+        },
+        {
+          "label": "burlap",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/convict"
+    },
+    {
+      "id": "fraud",
+      "word": "fraud",
+      "es": "fraude",
+      "en": "the crime of getting money by deceiving people",
+      "example": "He went to prison for fraud.",
+      "translation": "Fue a la cárcel por fraude.",
+      "prompt": "He went to prison for ___.",
+      "choices": [
+        {
+          "label": "fraud",
+          "correct": true
+        },
+        {
+          "label": "modesty",
+          "correct": false
+        },
+        {
+          "label": "blindness",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/fraud"
+    },
+    {
+      "id": "bribery",
+      "word": "bribery",
+      "es": "soborno",
+      "en": "the act of giving money or presents so someone does something for you",
+      "example": "The official was accused of bribery.",
+      "translation": "El funcionario fue acusado de soborno.",
+      "prompt": "The official was accused of ___.",
+      "choices": [
+        {
+          "label": "bribery",
+          "correct": true
+        },
+        {
+          "label": "honesty",
+          "correct": false
+        },
+        {
+          "label": "kindness",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/bribery"
+    },
+    {
+      "id": "lawsuit",
+      "word": "lawsuit",
+      "es": "demanda; pleito",
+      "en": "a problem taken to a law court by a person or an organization",
+      "example": "The company faces a lawsuit from its former workers.",
+      "translation": "La empresa se enfrenta a una demanda de sus extrabajadores.",
+      "prompt": "The company faces a ___ from its former workers.",
+      "choices": [
+        {
+          "label": "lawsuit",
+          "correct": true
+        },
+        {
+          "label": "banquet",
+          "correct": false
+        },
+        {
+          "label": "quilt",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/lawsuit"
+    },
+    {
+      "id": "hostage",
+      "word": "hostage",
+      "es": "rehén",
+      "en": "someone taken as a prisoner to force others to do something",
+      "example": "The police freed the hostage after long talks.",
+      "translation": "La policía liberó al rehén tras largas negociaciones.",
+      "prompt": "The police freed the ___ after long talks.",
+      "choices": [
+        {
+          "label": "hostage",
+          "correct": true
+        },
+        {
+          "label": "glacier",
+          "correct": false
+        },
+        {
+          "label": "chandelier",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/hostage"
     }
   ]
 }
