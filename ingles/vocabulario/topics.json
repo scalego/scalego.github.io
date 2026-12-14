@@ -181,6 +181,18 @@
       ]
     },
     {
+      "id": "cuerpo2",
+      "title": "Más partes del cuerpo",
+      "cards": [
+        "arm",
+        "leg",
+        "ear",
+        "nose",
+        "mouth",
+        "tooth"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
