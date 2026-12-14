@@ -2,7 +2,7 @@
   "id": "unit-01-a1",
   "level": "A1",
   "topic": "Vocabulario A1 por temas",
-  "version": 13,
+  "version": 14,
   "cards": [
     {
       "id": "family",
@@ -2019,6 +2019,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/cake"
+    },
+    {
+      "id": "arm",
+      "word": "arm",
+      "es": "brazo",
+      "en": "the part of your body from your shoulder to your hand",
+      "example": "Your wrist and your shoulder are at opposite ends of your arm.",
+      "translation": "La muñeca y el hombro están en extremos opuestos del brazo.",
+      "prompt": "Your wrist and your shoulder are at opposite ends of your ___.",
+      "choices": [
+        {
+          "label": "arm",
+          "correct": true
+        },
+        {
+          "label": "calf",
+          "correct": false
+        },
+        {
+          "label": "thumb",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/arm"
+    },
+    {
+      "id": "leg",
+      "word": "leg",
+      "es": "pierna",
+      "en": "one of the parts of your body that you use to stand and walk",
+      "example": "A long sock covers your foot and part of your leg, up to the knee.",
+      "translation": "Un calcetín largo cubre el pie y parte de la pierna, hasta la rodilla.",
+      "prompt": "A long sock covers your foot and part of your ___, up to the knee.",
+      "choices": [
+        {
+          "label": "leg",
+          "correct": true
+        },
+        {
+          "label": "cheek",
+          "correct": false
+        },
+        {
+          "label": "chin",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/leg"
+    },
+    {
+      "id": "ear",
+      "word": "ear",
+      "es": "oreja; oído",
+      "en": "the part of your body that you hear with",
+      "example": "She held the phone to her ear to hear her friend.",
+      "translation": "Se acercó el teléfono al oído para escuchar a su amiga.",
+      "prompt": "She held the phone to her ___ to hear her friend.",
+      "choices": [
+        {
+          "label": "ear",
+          "correct": true
+        },
+        {
+          "label": "eyebrow",
+          "correct": false
+        },
+        {
+          "label": "forehead",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/ear"
+    },
+    {
+      "id": "nose",
+      "word": "nose",
+      "es": "nariz",
+      "en": "the part of your face that you use to smell and breathe",
+      "example": "To smell the soup, she breathed in through her nose.",
+      "translation": "Para oler la sopa, inspiró por la nariz.",
+      "prompt": "To smell the soup, she breathed in through her ___.",
+      "choices": [
+        {
+          "label": "nose",
+          "correct": true
+        },
+        {
+          "label": "lip",
+          "correct": false
+        },
+        {
+          "label": "tongue",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/nose"
+    },
+    {
+      "id": "mouth",
+      "word": "mouth",
+      "es": "boca",
+      "en": "the opening in your face that you use to eat and speak",
+      "example": "She opened her mouth wide so the dentist could see all her teeth.",
+      "translation": "Abrió bien la boca para que el dentista pudiera verle todos los dientes.",
+      "prompt": "She opened her ___ wide so the dentist could see all her teeth.",
+      "choices": [
+        {
+          "label": "mouth",
+          "correct": true
+        },
+        {
+          "label": "eyelid",
+          "correct": false
+        },
+        {
+          "label": "nostril",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/mouth"
+    },
+    {
+      "id": "tooth",
+      "word": "tooth",
+      "es": "diente",
+      "en": "one of the hard white things in your mouth that you use to bite and chew",
+      "example": "The dentist took out one tooth, so now there is a gap when I smile.",
+      "translation": "El dentista me sacó un diente, así que ahora se me ve un hueco cuando sonrío.",
+      "prompt": "The dentist took out one ___, so now there is a gap when I smile.",
+      "choices": [
+        {
+          "label": "tooth",
+          "correct": true
+        },
+        {
+          "label": "gum",
+          "correct": false
+        },
+        {
+          "label": "jaw",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/tooth"
     }
   ]
 }
