@@ -378,6 +378,18 @@
       ]
     },
     {
+      "id": "animales2",
+      "title": "Más animales",
+      "cards": [
+        "chicken",
+        "duck",
+        "rabbit",
+        "mouse",
+        "snake",
+        "lion"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
