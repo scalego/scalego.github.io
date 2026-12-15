@@ -2,7 +2,7 @@
   "id": "unit-01-a2",
   "level": "A2",
   "topic": "Vocabulario A2 por temas",
-  "version": 14,
+  "version": 15,
   "cards": [
     {
       "id": "travel",
@@ -2019,6 +2019,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/comb"
+    },
+    {
+      "id": "chicken",
+      "word": "chicken",
+      "es": "pollo, gallina",
+      "en": "a type of bird kept on a farm for its eggs or its meat",
+      "example": "The chicken is in the yard with its chicks.",
+      "translation": "La gallina está en el corral con sus pollitos.",
+      "prompt": "The ___ is in the yard with its chicks.",
+      "choices": [
+        {
+          "label": "chicken",
+          "correct": true
+        },
+        {
+          "label": "pig",
+          "correct": false
+        },
+        {
+          "label": "sheep",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/chicken"
+    },
+    {
+      "id": "duck",
+      "word": "duck",
+      "es": "pato",
+      "en": "a bird that lives by water and has webbed feet and a large beak",
+      "example": "The duck has a wide beak and swims in the pond.",
+      "translation": "El pato tiene un pico ancho y nada en el estanque.",
+      "prompt": "The ___ has a wide beak and swims in the pond.",
+      "choices": [
+        {
+          "label": "duck",
+          "correct": true
+        },
+        {
+          "label": "goat",
+          "correct": false
+        },
+        {
+          "label": "donkey",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/duck"
+    },
+    {
+      "id": "rabbit",
+      "word": "rabbit",
+      "es": "conejo",
+      "en": "a small animal with long ears and large front teeth that moves by jumping",
+      "example": "The rabbit has long ears and hops on its back legs.",
+      "translation": "El conejo tiene las orejas largas y se desplaza a saltos sobre las patas traseras.",
+      "prompt": "The ___ has long ears and hops on its back legs.",
+      "choices": [
+        {
+          "label": "rabbit",
+          "correct": true
+        },
+        {
+          "label": "tiger",
+          "correct": false
+        },
+        {
+          "label": "wolf",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/rabbit"
+    },
+    {
+      "id": "mouse",
+      "word": "mouse",
+      "es": "ratón",
+      "en": "a small mammal with short fur, a pointed face, and a long tail",
+      "example": "A little mouse eats the cheese in the kitchen.",
+      "translation": "Un ratón pequeño se come el queso de la cocina.",
+      "prompt": "A little ___ eats the cheese in the kitchen.",
+      "choices": [
+        {
+          "label": "mouse",
+          "correct": true
+        },
+        {
+          "label": "elephant",
+          "correct": false
+        },
+        {
+          "label": "kangaroo",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/mouse"
+    },
+    {
+      "id": "snake",
+      "word": "snake",
+      "es": "serpiente",
+      "en": "a reptile with a long body and no legs",
+      "example": "The snake has no legs.",
+      "translation": "La serpiente no tiene patas.",
+      "prompt": "The ___ has no legs.",
+      "choices": [
+        {
+          "label": "snake",
+          "correct": true
+        },
+        {
+          "label": "frog",
+          "correct": false
+        },
+        {
+          "label": "spider",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/snake"
+    },
+    {
+      "id": "lion",
+      "word": "lion",
+      "es": "león",
+      "en": "a large wild animal of the cat family that lives in Africa and southern Asia",
+      "example": "The lion is a big wild cat. The male usually has a mane.",
+      "translation": "El león es un felino salvaje de gran tamaño. El macho suele tener melena.",
+      "prompt": "The ___ is a big wild cat. The male usually has a mane.",
+      "choices": [
+        {
+          "label": "lion",
+          "correct": true
+        },
+        {
+          "label": "dolphin",
+          "correct": false
+        },
+        {
+          "label": "eagle",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/lion"
     }
   ]
 }
