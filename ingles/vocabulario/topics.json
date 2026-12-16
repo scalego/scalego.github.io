@@ -575,6 +575,18 @@
       ]
     },
     {
+      "id": "deportes",
+      "title": "Entrenamiento y competición",
+      "cards": [
+        "coach",
+        "score",
+        "tournament",
+        "defeat",
+        "athlete",
+        "league"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
