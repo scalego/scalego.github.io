@@ -2,7 +2,7 @@
   "id": "unit-01-b1",
   "level": "B1",
   "topic": "Vocabulario B1 por temas",
-  "version": 14,
+  "version": 15,
   "cards": [
     {
       "id": "achieve",
@@ -2019,6 +2019,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/tuna"
+    },
+    {
+      "id": "coach",
+      "word": "coach",
+      "es": "entrenador",
+      "en": "a person whose job is to train a sports player or a team",
+      "example": "The coach asks the players to run faster.",
+      "translation": "El entrenador pide a los jugadores que corran más rápido.",
+      "prompt": "The ___ asks the players to run faster.",
+      "choices": [
+        {
+          "label": "coach",
+          "correct": true
+        },
+        {
+          "label": "fan",
+          "correct": false
+        },
+        {
+          "label": "rival",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/coach"
+    },
+    {
+      "id": "score",
+      "word": "score",
+      "es": "marcar",
+      "en": "to win a point or a goal in a sport or game",
+      "example": "He tries to score a goal in every match.",
+      "translation": "Intenta marcar un gol en cada partido.",
+      "prompt": "He tries to ___ a goal in every match.",
+      "choices": [
+        {
+          "label": "score",
+          "correct": true
+        },
+        {
+          "label": "mark",
+          "correct": false
+        },
+        {
+          "label": "whistle",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/score"
+    },
+    {
+      "id": "tournament",
+      "word": "tournament",
+      "es": "torneo",
+      "en": "a competition with a series of games between players or teams",
+      "example": "She wins the tennis tournament every year.",
+      "translation": "Ella gana el torneo de tenis todos los años.",
+      "prompt": "She wins the tennis ___ every year.",
+      "choices": [
+        {
+          "label": "tournament",
+          "correct": true
+        },
+        {
+          "label": "racket",
+          "correct": false
+        },
+        {
+          "label": "net",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/tournament"
+    },
+    {
+      "id": "defeat",
+      "word": "defeat",
+      "es": "derrotar",
+      "en": "to win against someone in a game or competition",
+      "example": "They want to defeat the champions 3-0 in the final.",
+      "translation": "Quieren derrotar a los campeones por 3-0 en la final.",
+      "prompt": "They want to ___ the champions 3-0 in the final.",
+      "choices": [
+        {
+          "label": "defeat",
+          "correct": true
+        },
+        {
+          "label": "follow",
+          "correct": false
+        },
+        {
+          "label": "join",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/defeat"
+    },
+    {
+      "id": "athlete",
+      "word": "athlete",
+      "es": "atleta",
+      "en": "a person who is very good at sports and competes in events",
+      "example": "The athlete trains six days a week.",
+      "translation": "El atleta entrena seis días a la semana.",
+      "prompt": "The ___ trains six days a week.",
+      "choices": [
+        {
+          "label": "athlete",
+          "correct": true
+        },
+        {
+          "label": "spectator",
+          "correct": false
+        },
+        {
+          "label": "commentator",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/athlete"
+    },
+    {
+      "id": "league",
+      "word": "league",
+      "es": "liga",
+      "en": "a group of teams that play against each other in a competition",
+      "example": "Their team plays in the national league.",
+      "translation": "Su equipo juega en la liga nacional.",
+      "prompt": "Their team plays in the national ___.",
+      "choices": [
+        {
+          "label": "league",
+          "correct": true
+        },
+        {
+          "label": "pitch",
+          "correct": false
+        },
+        {
+          "label": "track",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/league"
     }
   ]
 }
