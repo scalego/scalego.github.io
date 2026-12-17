@@ -2,7 +2,7 @@
   "id": "work-planning-b2",
   "level": "B2",
   "topic": "Vocabulario B2 por temas",
-  "version": 14,
+  "version": 15,
   "cards": [
     {
       "id": "deadline",
@@ -2019,6 +2019,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/thoughtful"
+    },
+    {
+      "id": "conductor",
+      "word": "conductor",
+      "es": "director de orquesta",
+      "en": "a person who directs a group of musicians",
+      "example": "The conductor stood in front of the orchestra and used a baton to set the tempo.",
+      "translation": "El director de orquesta se puso delante de los músicos y marcó el tempo con una batuta.",
+      "prompt": "The ___ stood in front of the orchestra and used a baton to set the tempo.",
+      "choices": [
+        {
+          "label": "conductor",
+          "correct": true
+        },
+        {
+          "label": "cellist",
+          "correct": false
+        },
+        {
+          "label": "drummer",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/conductor"
+    },
+    {
+      "id": "composer",
+      "word": "composer",
+      "es": "compositor",
+      "en": "a person who creates and writes music",
+      "example": "The credits list her as the composer because she wrote the music rather than performing it.",
+      "translation": "En los créditos figura como compositora porque escribió la música en lugar de interpretarla.",
+      "prompt": "The credits list her as the ___ because she wrote the music rather than performing it.",
+      "choices": [
+        {
+          "label": "composer",
+          "correct": true
+        },
+        {
+          "label": "vocalist",
+          "correct": false
+        },
+        {
+          "label": "guitarist",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/composer"
+    },
+    {
+      "id": "rehearsal",
+      "word": "rehearsal",
+      "es": "ensayo",
+      "en": "a session for practising before a performance",
+      "example": "We held a rehearsal before opening night to practise the scene without an audience.",
+      "translation": "Hicimos un ensayo antes del estreno para practicar la escena sin público.",
+      "prompt": "We held a ___ before opening night to practise the scene without an audience.",
+      "choices": [
+        {
+          "label": "rehearsal",
+          "correct": true
+        },
+        {
+          "label": "premiere",
+          "correct": false
+        },
+        {
+          "label": "encore",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/rehearsal"
+    },
+    {
+      "id": "soundtrack",
+      "word": "soundtrack",
+      "es": "banda sonora",
+      "en": "the recorded sound of a film, especially its music",
+      "example": "I downloaded the film's soundtrack so I could listen to all the songs from the film.",
+      "translation": "Me descargué la banda sonora de la película para escuchar todas sus canciones.",
+      "prompt": "I downloaded the film's ___ so I could listen to all the songs from the film.",
+      "choices": [
+        {
+          "label": "soundtrack",
+          "correct": true
+        },
+        {
+          "label": "subtitles",
+          "correct": false
+        },
+        {
+          "label": "costumes",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/soundtrack"
+    },
+    {
+      "id": "script",
+      "word": "script",
+      "es": "guion",
+      "en": "the written words that people say in a film, play, broadcast, or speech",
+      "example": "The actor checked the script to see which words she had to say in the next scene.",
+      "translation": "La actriz consultó el guion para ver qué tenía que decir en la siguiente escena.",
+      "prompt": "The actor checked the ___ to see which words she had to say in the next scene.",
+      "choices": [
+        {
+          "label": "script",
+          "correct": true
+        },
+        {
+          "label": "credits",
+          "correct": false
+        },
+        {
+          "label": "poster",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/script"
+    },
+    {
+      "id": "plot",
+      "word": "plot",
+      "es": "trama",
+      "en": "the sequence of events in a story, film, or play",
+      "example": "The plot follows a singer who loses her voice and learns to perform again.",
+      "translation": "La trama sigue a una cantante que pierde la voz y aprende a actuar de nuevo.",
+      "prompt": "The ___ follows a singer who loses her voice and learns to perform again.",
+      "choices": [
+        {
+          "label": "plot",
+          "correct": true
+        },
+        {
+          "label": "setting",
+          "correct": false
+        },
+        {
+          "label": "cast",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/plot"
     }
   ]
 }
