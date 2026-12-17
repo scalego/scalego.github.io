@@ -772,6 +772,18 @@
       ]
     },
     {
+      "id": "cineyteatro",
+      "title": "Cine, teatro y música",
+      "cards": [
+        "conductor",
+        "composer",
+        "rehearsal",
+        "soundtrack",
+        "script",
+        "plot"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
