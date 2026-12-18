@@ -956,6 +956,18 @@
       ]
     },
     {
+      "id": "cuidadopersonal",
+      "title": "Nutrición y cuidado personal",
+      "cards": [
+        "hygiene",
+        "nutrition",
+        "stamina",
+        "posture",
+        "digestion",
+        "protein"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
