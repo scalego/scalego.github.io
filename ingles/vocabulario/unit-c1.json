@@ -2,7 +2,7 @@
   "id": "work-decisions-c1",
   "level": "C1",
   "topic": "Trabajo y decisiones",
-  "version": 14,
+  "version": 15,
   "cards": [
     {
       "id": "setback",
@@ -1851,6 +1851,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/reluctant"
+    },
+    {
+      "id": "hygiene",
+      "word": "hygiene",
+      "es": "higiene",
+      "en": "how clean people keep themselves and their surroundings, especially to prevent illness",
+      "example": "The kitchen inspection focused on hygiene: clean worktops, clean utensils and proper handwashing.",
+      "translation": "La inspección de la cocina se centró en la higiene: encimeras y utensilios limpios y un buen lavado de manos.",
+      "prompt": "The kitchen inspection focused on ___: clean worktops, clean utensils and proper handwashing.",
+      "choices": [
+        {
+          "label": "hygiene",
+          "correct": true
+        },
+        {
+          "label": "hydration",
+          "correct": false
+        },
+        {
+          "label": "relaxation",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/hygiene"
+    },
+    {
+      "id": "nutrition",
+      "word": "nutrition",
+      "es": "nutrición",
+      "en": "the nutrients we get from food and how they affect our health",
+      "example": "In our lesson on nutrition, we compared what the body gets from different meals and how that affects our health.",
+      "translation": "En la clase de nutrición, comparamos lo que el cuerpo obtiene de distintas comidas y cómo influye en nuestra salud.",
+      "prompt": "In our lesson on ___, we compared what the body gets from different meals and how that affects our health.",
+      "choices": [
+        {
+          "label": "nutrition",
+          "correct": true
+        },
+        {
+          "label": "metabolism",
+          "correct": false
+        },
+        {
+          "label": "appetite",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/nutrition"
+    },
+    {
+      "id": "stamina",
+      "word": "stamina",
+      "es": "resistencia",
+      "en": "the physical or mental strength to keep doing something difficult for a long time",
+      "example": "She needed enough stamina to keep cycling for six hours without getting too tired to continue.",
+      "translation": "Necesitaba resistencia para pedalear seis horas sin cansarse tanto que tuviera que parar.",
+      "prompt": "She needed enough ___ to keep cycling for six hours without getting too tired to continue.",
+      "choices": [
+        {
+          "label": "stamina",
+          "correct": true
+        },
+        {
+          "label": "coordination",
+          "correct": false
+        },
+        {
+          "label": "reflexes",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/stamina"
+    },
+    {
+      "id": "posture",
+      "word": "posture",
+      "es": "postura",
+      "en": "the way you hold your back, neck and shoulders when you sit or stand",
+      "example": "To correct my posture at the desk, I straightened my back and relaxed my shoulders.",
+      "translation": "Para corregir mi postura en el escritorio, enderecé la espalda y relajé los hombros.",
+      "prompt": "To correct my ___ at the desk, I straightened my back and relaxed my shoulders.",
+      "choices": [
+        {
+          "label": "posture",
+          "correct": true
+        },
+        {
+          "label": "balance",
+          "correct": false
+        },
+        {
+          "label": "flexibility",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/posture"
+    },
+    {
+      "id": "digestion",
+      "word": "digestion",
+      "es": "digestión",
+      "en": "the process of breaking food down so the body can absorb nutrients from it",
+      "example": "During digestion, the body breaks food down into substances it can absorb.",
+      "translation": "Durante la digestión, el cuerpo descompone los alimentos en sustancias que puede absorber.",
+      "prompt": "During ___, the body breaks food down into substances it can absorb.",
+      "choices": [
+        {
+          "label": "digestion",
+          "correct": true
+        },
+        {
+          "label": "circulation",
+          "correct": false
+        },
+        {
+          "label": "respiration",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/digestion"
+    },
+    {
+      "id": "protein",
+      "word": "protein",
+      "es": "proteína",
+      "en": "a nutrient that the body uses to grow and repair tissue",
+      "example": "The body breaks down protein from foods such as eggs and beans into amino acids.",
+      "translation": "El cuerpo descompone en aminoácidos la proteína de alimentos como los huevos y las alubias.",
+      "prompt": "The body breaks down ___ from foods such as eggs and beans into amino acids.",
+      "choices": [
+        {
+          "label": "protein",
+          "correct": true
+        },
+        {
+          "label": "fibre",
+          "correct": false
+        },
+        {
+          "label": "starch",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/protein"
     }
   ]
 }
