@@ -1140,6 +1140,18 @@
       ]
     },
     {
+      "id": "climacosechas",
+      "title": "Clima, cosechas y escasez",
+      "cards": [
+        "drought",
+        "arid",
+        "fertile",
+        "torrential",
+        "scarcity",
+        "famine"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
