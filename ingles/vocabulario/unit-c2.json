@@ -2,7 +2,7 @@
   "id": "unit-01-c2",
   "level": "C2",
   "topic": "Expresión avanzada",
-  "version": 13,
+  "version": 14,
   "cards": [
     {
       "id": "ubiquitous",
@@ -1851,6 +1851,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/hostage"
+    },
+    {
+      "id": "drought",
+      "word": "drought",
+      "es": "sequía",
+      "en": "a long period with little or no rain",
+      "example": "After six months with almost no rain, the drought left the reservoirs nearly empty.",
+      "translation": "Tras seis meses en los que apenas llovió, la sequía dejó los embalses casi vacíos.",
+      "prompt": "After six months with almost no rain, the ___ left the reservoirs nearly empty.",
+      "choices": [
+        {
+          "label": "drought",
+          "correct": true
+        },
+        {
+          "label": "blizzard",
+          "correct": false
+        },
+        {
+          "label": "monsoon",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/drought"
+    },
+    {
+      "id": "arid",
+      "word": "arid",
+      "es": "árido",
+      "en": "very dry, with too little rain for most plants to grow",
+      "example": "The climate is so arid that only plants that need very little water can survive here.",
+      "translation": "El clima es tan árido que aquí solo sobreviven las plantas que necesitan muy poca agua.",
+      "prompt": "The climate is so ___ that only plants that need very little water can survive here.",
+      "choices": [
+        {
+          "label": "arid",
+          "correct": true
+        },
+        {
+          "label": "muggy",
+          "correct": false
+        },
+        {
+          "label": "windy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/arid"
+    },
+    {
+      "id": "fertile",
+      "word": "fertile",
+      "es": "fértil",
+      "en": "able to produce many healthy crops",
+      "example": "The soil is so fertile that the farmers get large harvests even without adding fertiliser.",
+      "translation": "El suelo es tan fértil que los agricultores obtienen buenas cosechas incluso sin abonar la tierra.",
+      "prompt": "The soil is so ___ that the farmers get large harvests even without adding fertiliser.",
+      "choices": [
+        {
+          "label": "fertile",
+          "correct": true
+        },
+        {
+          "label": "rocky",
+          "correct": false
+        },
+        {
+          "label": "waterlogged",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/fertile"
+    },
+    {
+      "id": "torrential",
+      "word": "torrential",
+      "es": "torrencial",
+      "en": "used to describe extremely heavy rain",
+      "example": "The rain was so torrential that it sounded like a waterfall hitting the roof.",
+      "translation": "La lluvia era tan torrencial que sonaba como una cascada al caer sobre el tejado.",
+      "prompt": "The rain was so ___ that it sounded like a waterfall hitting the roof.",
+      "choices": [
+        {
+          "label": "torrential",
+          "correct": true
+        },
+        {
+          "label": "intermittent",
+          "correct": false
+        },
+        {
+          "label": "gentle",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/torrential"
+    },
+    {
+      "id": "scarcity",
+      "word": "scarcity",
+      "es": "escasez",
+      "en": "a situation in which something is hard to find or obtain",
+      "example": "The scarcity of clean water meant that most families could get only a few litres a day.",
+      "translation": "La escasez de agua potable hacía que la mayoría de las familias solo pudiera conseguir unos pocos litros al día.",
+      "prompt": "The ___ of clean water meant that most families could get only a few litres a day.",
+      "choices": [
+        {
+          "label": "scarcity",
+          "correct": true
+        },
+        {
+          "label": "purity",
+          "correct": false
+        },
+        {
+          "label": "recycling",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/scarcity"
+    },
+    {
+      "id": "famine",
+      "word": "famine",
+      "es": "hambruna",
+      "en": "a severe shortage of food that causes widespread hunger, illness or death",
+      "example": "Officials declared a famine after confirming that the lack of food was causing widespread starvation and deaths.",
+      "translation": "Las autoridades declararon una hambruna tras confirmar que la falta de alimentos estaba provocando hambre generalizada y muertes.",
+      "prompt": "Officials declared a ___ after confirming that the lack of food was causing widespread starvation and deaths.",
+      "choices": [
+        {
+          "label": "famine",
+          "correct": true
+        },
+        {
+          "label": "recession",
+          "correct": false
+        },
+        {
+          "label": "blockade",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/famine"
     }
   ]
 }
