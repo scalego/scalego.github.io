@@ -193,6 +193,18 @@
       ]
     },
     {
+      "id": "escribir",
+      "title": "Leer, escribir y estudiar",
+      "cards": [
+        "pen",
+        "paper",
+        "desk",
+        "computer",
+        "letter",
+        "page"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
