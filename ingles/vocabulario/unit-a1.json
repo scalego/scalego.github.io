@@ -2,7 +2,7 @@
   "id": "unit-01-a1",
   "level": "A1",
   "topic": "Vocabulario A1 por temas",
-  "version": 14,
+  "version": 15,
   "cards": [
     {
       "id": "family",
@@ -2163,6 +2163,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/tooth"
+    },
+    {
+      "id": "pen",
+      "word": "pen",
+      "es": "bolígrafo",
+      "en": "a tool that you write or draw with using ink",
+      "example": "I wrote my name with a pen that uses blue ink.",
+      "translation": "Escribí mi nombre con un bolígrafo de tinta azul.",
+      "prompt": "I wrote my name with a ___ that uses blue ink.",
+      "choices": [
+        {
+          "label": "pen",
+          "correct": true
+        },
+        {
+          "label": "crayon",
+          "correct": false
+        },
+        {
+          "label": "ruler",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pen"
+    },
+    {
+      "id": "paper",
+      "word": "paper",
+      "es": "papel",
+      "en": "a thin material you can write, draw or print on",
+      "example": "I took a white sheet of paper from the printer to write a note.",
+      "translation": "Cogí una hoja de papel blanco de la impresora para escribir una nota.",
+      "prompt": "I took a white sheet of ___ from the printer to write a note.",
+      "choices": [
+        {
+          "label": "paper",
+          "correct": true
+        },
+        {
+          "label": "foam",
+          "correct": false
+        },
+        {
+          "label": "fabric",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/paper"
+    },
+    {
+      "id": "desk",
+      "word": "desk",
+      "es": "escritorio",
+      "en": "a table that you use for work or study",
+      "example": "I sat down to work at my desk and put my notes in its top drawer.",
+      "translation": "Me senté a trabajar en mi escritorio y guardé mis apuntes en el cajón de arriba.",
+      "prompt": "I sat down to work at my ___ and put my notes in its top drawer.",
+      "choices": [
+        {
+          "label": "desk",
+          "correct": true
+        },
+        {
+          "label": "bench",
+          "correct": false
+        },
+        {
+          "label": "stool",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/desk"
+    },
+    {
+      "id": "computer",
+      "word": "computer",
+      "es": "ordenador",
+      "en": "an electronic machine you can use to write, work with numbers or store pictures and files",
+      "example": "I used the computer to type my homework and save it as a file.",
+      "translation": "Usé el ordenador para escribir la tarea y guardarla como archivo.",
+      "prompt": "I used the ___ to type my homework and save it as a file.",
+      "choices": [
+        {
+          "label": "computer",
+          "correct": true
+        },
+        {
+          "label": "calculator",
+          "correct": false
+        },
+        {
+          "label": "radio",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/computer"
+    },
+    {
+      "id": "letter",
+      "word": "letter",
+      "es": "carta",
+      "en": "a written message that you usually send in an envelope",
+      "example": "When my friend moved away, I wrote her a two-page letter and put it in an envelope.",
+      "translation": "Cuando mi amiga se mudó, le escribí una carta de dos páginas y la metí en un sobre.",
+      "prompt": "When my friend moved away, I wrote her a two-page ___ and put it in an envelope.",
+      "choices": [
+        {
+          "label": "letter",
+          "correct": true
+        },
+        {
+          "label": "postcard",
+          "correct": false
+        },
+        {
+          "label": "leaflet",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/letter"
+    },
+    {
+      "id": "page",
+      "word": "page",
+      "es": "página",
+      "en": "one side of a sheet of paper in a book or magazine",
+      "example": "Open your book at page 12 and read the first line.",
+      "translation": "Abre el libro por la página 12 y lee la primera línea.",
+      "prompt": "Open your book at ___ 12 and read the first line.",
+      "choices": [
+        {
+          "label": "page",
+          "correct": true
+        },
+        {
+          "label": "margin",
+          "correct": false
+        },
+        {
+          "label": "cover",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/page"
     }
   ]
 }
