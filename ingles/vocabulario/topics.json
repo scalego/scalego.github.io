@@ -402,6 +402,18 @@
       ]
     },
     {
+      "id": "avion",
+      "title": "Viajar en avión",
+      "cards": [
+        "suitcase",
+        "passenger",
+        "airport",
+        "flight",
+        "passport",
+        "guidebook"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
