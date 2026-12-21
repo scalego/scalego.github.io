@@ -2,7 +2,7 @@
   "id": "unit-01-a2",
   "level": "A2",
   "topic": "Vocabulario A2 por temas",
-  "version": 15,
+  "version": 16,
   "cards": [
     {
       "id": "travel",
@@ -2163,6 +2163,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/lion"
+    },
+    {
+      "id": "suitcase",
+      "word": "suitcase",
+      "es": "maleta",
+      "en": "a large case with a handle for carrying clothes when you travel",
+      "example": "I packed my clothes in a hard suitcase with four wheels and a long handle.",
+      "translation": "Metí la ropa en una maleta rígida con cuatro ruedas y un asa larga.",
+      "prompt": "I packed my clothes in a hard ___ with four wheels and a long handle.",
+      "choices": [
+        {
+          "label": "suitcase",
+          "correct": true
+        },
+        {
+          "label": "backpack",
+          "correct": false
+        },
+        {
+          "label": "handbag",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/suitcase"
+    },
+    {
+      "id": "passenger",
+      "word": "passenger",
+      "es": "pasajero",
+      "en": "a person travelling in a vehicle who is not driving it or working on it",
+      "example": "I was a passenger on the plane: I had a ticket and I was not working on board.",
+      "translation": "Iba de pasajero en el avión: tenía un billete y no trabajaba a bordo.",
+      "prompt": "I was a ___ on the plane: I had a ticket and I was not working on board.",
+      "choices": [
+        {
+          "label": "passenger",
+          "correct": true
+        },
+        {
+          "label": "pilot",
+          "correct": false
+        },
+        {
+          "label": "mechanic",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/passenger"
+    },
+    {
+      "id": "airport",
+      "word": "airport",
+      "es": "aeropuerto",
+      "en": "a place where planes take off and land, with buildings where people can wait",
+      "example": "We went to the airport to meet Ana after her plane landed.",
+      "translation": "Fuimos al aeropuerto a recoger a Ana después de que aterrizara su avión.",
+      "prompt": "We went to the ___ to meet Ana after her plane landed.",
+      "choices": [
+        {
+          "label": "airport",
+          "correct": true
+        },
+        {
+          "label": "seaport",
+          "correct": false
+        },
+        {
+          "label": "bus station",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/airport"
+    },
+    {
+      "id": "flight",
+      "word": "flight",
+      "es": "vuelo",
+      "en": "a journey in a plane",
+      "example": "Our flight from Madrid to London took two hours from take-off to landing.",
+      "translation": "Nuestro vuelo de Madrid a Londres duró dos horas desde el despegue hasta el aterrizaje.",
+      "prompt": "Our ___ from Madrid to London took two hours from take-off to landing.",
+      "choices": [
+        {
+          "label": "flight",
+          "correct": true
+        },
+        {
+          "label": "ferry",
+          "correct": false
+        },
+        {
+          "label": "cruise",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/flight"
+    },
+    {
+      "id": "passport",
+      "word": "passport",
+      "es": "pasaporte",
+      "en": "an official document that shows who you are and lets you travel to other countries",
+      "example": "At the border I showed my passport, a small book with my photo and nationality.",
+      "translation": "En la frontera enseñé mi pasaporte, un librito con mi foto y mi nacionalidad.",
+      "prompt": "At the border I showed my ___, a small book with my photo and nationality.",
+      "choices": [
+        {
+          "label": "passport",
+          "correct": true
+        },
+        {
+          "label": "visa",
+          "correct": false
+        },
+        {
+          "label": "boarding pass",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/passport"
+    },
+    {
+      "id": "guidebook",
+      "word": "guidebook",
+      "es": "guía de viaje",
+      "en": "a book that gives visitors information about a place",
+      "example": "We bought a 200-page guidebook to find out which places to visit in Rome.",
+      "translation": "Compramos una guía de viaje de 200 páginas para saber qué lugares visitar en Roma.",
+      "prompt": "We bought a 200-page ___ to find out which places to visit in Rome.",
+      "choices": [
+        {
+          "label": "guidebook",
+          "correct": true
+        },
+        {
+          "label": "timetable",
+          "correct": false
+        },
+        {
+          "label": "brochure",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/guidebook"
     }
   ]
 }
