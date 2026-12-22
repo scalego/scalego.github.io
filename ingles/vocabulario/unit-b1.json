@@ -2,7 +2,7 @@
   "id": "unit-01-b1",
   "level": "B1",
   "topic": "Vocabulario B1 por temas",
-  "version": 15,
+  "version": 16,
   "cards": [
     {
       "id": "achieve",
@@ -2163,6 +2163,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/league"
+    },
+    {
+      "id": "pedestrian",
+      "word": "pedestrian",
+      "es": "peatón",
+      "en": "someone who is walking, especially where there is traffic",
+      "example": "A pedestrian who was out walking, with no bike or car, crossed the street at the lights.",
+      "translation": "Un peatón que iba a pie, sin bicicleta ni coche, cruzó la calle por el semáforo.",
+      "prompt": "A ___ who was out walking, with no bike or car, crossed the street at the lights.",
+      "choices": [
+        {
+          "label": "pedestrian",
+          "correct": true
+        },
+        {
+          "label": "cyclist",
+          "correct": false
+        },
+        {
+          "label": "motorist",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pedestrian"
+    },
+    {
+      "id": "pavement",
+      "word": "pavement",
+      "es": "acera",
+      "en": "the hard path beside a street where people walk",
+      "example": "We walked side by side along the wide pavement while cars passed on the road.",
+      "translation": "Caminamos uno al lado del otro por la acera ancha mientras los coches pasaban por la calzada.",
+      "prompt": "We walked side by side along the wide ___ while cars passed on the road.",
+      "choices": [
+        {
+          "label": "pavement",
+          "correct": true
+        },
+        {
+          "label": "kerb",
+          "correct": false
+        },
+        {
+          "label": "gutter",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pavement"
+    },
+    {
+      "id": "crossing",
+      "word": "crossing",
+      "es": "paso",
+      "en": "a place where people can get from one side of a road, river or border to the other",
+      "example": "The children waited at the pedestrian crossing, where white stripes marked a safe place to cross the road.",
+      "translation": "Los niños esperaron en el paso de peatones, donde unas rayas blancas señalaban un lugar seguro para cruzar la calle.",
+      "prompt": "The children waited at the pedestrian ___, where white stripes marked a safe place to cross the road.",
+      "choices": [
+        {
+          "label": "crossing",
+          "correct": true
+        },
+        {
+          "label": "junction",
+          "correct": false
+        },
+        {
+          "label": "roundabout",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/crossing"
+    },
+    {
+      "id": "fare",
+      "word": "fare",
+      "es": "precio del billete",
+      "en": "the amount you pay to travel by bus, train or another means of transport",
+      "example": "The standard bus fare is two euros for each passenger, with no extra charges.",
+      "translation": "El billete normal de autobús cuesta dos euros por pasajero, sin recargos.",
+      "prompt": "The standard bus ___ is two euros for each passenger, with no extra charges.",
+      "choices": [
+        {
+          "label": "fare",
+          "correct": true
+        },
+        {
+          "label": "toll",
+          "correct": false
+        },
+        {
+          "label": "surcharge",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/fare"
+    },
+    {
+      "id": "route",
+      "word": "route",
+      "es": "ruta",
+      "en": "the way you take to get from one place to another",
+      "example": "The bus follows the same route every day, going down the same streets from the first stop to the last.",
+      "translation": "El autobús sigue la misma ruta cada día y pasa por las mismas calles desde la primera parada hasta la última.",
+      "prompt": "The bus follows the same ___ every day, going down the same streets from the first stop to the last.",
+      "choices": [
+        {
+          "label": "route",
+          "correct": true
+        },
+        {
+          "label": "detour",
+          "correct": false
+        },
+        {
+          "label": "lane",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/route"
+    },
+    {
+      "id": "brake",
+      "word": "brake",
+      "es": "freno",
+      "en": "a device for slowing down or stopping a vehicle, or the control that makes it work",
+      "example": "I pressed the brake pedal to slow the car down and bring it to a stop.",
+      "translation": "Pisé el pedal del freno para reducir la velocidad y detener el coche.",
+      "prompt": "I pressed the ___ pedal to slow the car down and bring it to a stop.",
+      "choices": [
+        {
+          "label": "brake",
+          "correct": true
+        },
+        {
+          "label": "accelerator",
+          "correct": false
+        },
+        {
+          "label": "clutch",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/brake"
     }
   ]
 }
