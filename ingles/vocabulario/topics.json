@@ -611,6 +611,18 @@
       ]
     },
     {
+      "id": "movilidad",
+      "title": "Moverse por la ciudad",
+      "cards": [
+        "pedestrian",
+        "pavement",
+        "crossing",
+        "fare",
+        "route",
+        "brake"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
