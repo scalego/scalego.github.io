@@ -820,6 +820,18 @@
       ]
     },
     {
+      "id": "universidad",
+      "title": "Estudiar en la universidad",
+      "cards": [
+        "seminar",
+        "graduate",
+        "academic",
+        "thesis",
+        "assessment",
+        "draft"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
