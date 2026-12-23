@@ -2,7 +2,7 @@
   "id": "work-planning-b2",
   "level": "B2",
   "topic": "Vocabulario B2 por temas",
-  "version": 15,
+  "version": 16,
   "cards": [
     {
       "id": "deadline",
@@ -2163,6 +2163,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/plot"
+    },
+    {
+      "id": "seminar",
+      "word": "seminar",
+      "es": "seminario",
+      "en": "a meeting in which a small group studies and discusses a subject with a teacher or expert",
+      "example": "In the seminar, all eight students discussed the same article with their tutor instead of listening to a talk.",
+      "translation": "En el seminario, los ocho estudiantes comentaron el mismo artículo con su tutor en vez de escuchar una charla.",
+      "prompt": "In the ___, all eight students discussed the same article with their tutor instead of listening to a talk.",
+      "choices": [
+        {
+          "label": "seminar",
+          "correct": true
+        },
+        {
+          "label": "lecture",
+          "correct": false
+        },
+        {
+          "label": "ceremony",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/seminar"
+    },
+    {
+      "id": "graduate",
+      "word": "graduate",
+      "es": "graduado universitario",
+      "en": "someone who has completed a first degree at a university or college",
+      "example": "Marta finished her first university degree last week, so she is now a graduate.",
+      "translation": "Marta terminó su primer grado universitario la semana pasada, así que ya es graduada.",
+      "prompt": "Marta finished her first university degree last week, so she is now a ___.",
+      "choices": [
+        {
+          "label": "graduate",
+          "correct": true
+        },
+        {
+          "label": "dropout",
+          "correct": false
+        },
+        {
+          "label": "undergraduate",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/graduate"
+    },
+    {
+      "id": "academic",
+      "word": "academic",
+      "es": "académico",
+      "en": "relating to education, study or research",
+      "example": "The journal publishes academic articles based on university research rather than advice on practical skills.",
+      "translation": "La revista publica artículos académicos basados en investigaciones universitarias, no consejos sobre habilidades prácticas.",
+      "prompt": "The journal publishes ___ articles based on university research rather than advice on practical skills.",
+      "choices": [
+        {
+          "label": "academic",
+          "correct": true
+        },
+        {
+          "label": "athletic",
+          "correct": false
+        },
+        {
+          "label": "vocational",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/academic"
+    },
+    {
+      "id": "thesis",
+      "word": "thesis",
+      "es": "tesis",
+      "en": "a long piece of writing on a subject, usually for a university degree",
+      "example": "Her doctoral thesis was a 200-page study based on three years of original research.",
+      "translation": "Su tesis doctoral era un estudio de 200 páginas basado en tres años de investigación original.",
+      "prompt": "Her doctoral ___ was a 200-page study based on three years of original research.",
+      "choices": [
+        {
+          "label": "thesis",
+          "correct": true
+        },
+        {
+          "label": "bibliography",
+          "correct": false
+        },
+        {
+          "label": "abstract",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/thesis"
+    },
+    {
+      "id": "assessment",
+      "word": "assessment",
+      "es": "evaluación",
+      "en": "the process or result of judging the quality, value or importance of something",
+      "example": "For the final assessment, the teachers used clear criteria to judge the quality of each student's work.",
+      "translation": "Para la evaluación final, los profesores usaron criterios claros para valorar la calidad del trabajo de cada estudiante.",
+      "prompt": "For the final ___, the teachers used clear criteria to judge the quality of each student's work.",
+      "choices": [
+        {
+          "label": "assessment",
+          "correct": true
+        },
+        {
+          "label": "registration",
+          "correct": false
+        },
+        {
+          "label": "attendance",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/assessment"
+    },
+    {
+      "id": "draft",
+      "word": "draft",
+      "es": "borrador",
+      "en": "a version of a text or plan that is not yet in its finished form",
+      "example": "I sent my tutor a first draft with all the sections written out, but I still planned to revise the wording.",
+      "translation": "Le envié a mi tutor un primer borrador con todos los apartados redactados, pero aún pensaba revisar el texto.",
+      "prompt": "I sent my tutor a first ___ with all the sections written out, but I still planned to revise the wording.",
+      "choices": [
+        {
+          "label": "draft",
+          "correct": true
+        },
+        {
+          "label": "outline",
+          "correct": false
+        },
+        {
+          "label": "transcript",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/draft"
     }
   ]
 }
