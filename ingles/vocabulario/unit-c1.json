@@ -2,7 +2,7 @@
   "id": "work-decisions-c1",
   "level": "C1",
   "topic": "Trabajo y decisiones",
-  "version": 15,
+  "version": 16,
   "cards": [
     {
       "id": "setback",
@@ -1995,6 +1995,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/protein"
+    },
+    {
+      "id": "recruitment",
+      "word": "recruitment",
+      "es": "selección de personal; contratación",
+      "en": "the process of finding people to work for a company or become new members of an organization",
+      "example": "The company spends a lot on recruitment because it needs experienced engineers.",
+      "translation": "La empresa gasta mucho en selección de personal porque necesita ingenieros con experiencia.",
+      "prompt": "The company spends a lot on ___ because it needs experienced engineers.",
+      "choices": [
+        {
+          "label": "recruitment",
+          "correct": true
+        },
+        {
+          "label": "resignation",
+          "correct": false
+        },
+        {
+          "label": "promotion",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/recruitment"
+    },
+    {
+      "id": "trainee",
+      "word": "trainee",
+      "es": "persona en prácticas; aprendiz",
+      "en": "a person who is learning and practising the skills of a particular job",
+      "example": "As a trainee, she spends two days a week at college and the rest of the week in the office.",
+      "translation": "Como persona en prácticas, pasa dos días a la semana en la universidad y el resto de la semana en la oficina.",
+      "prompt": "As a ___, she spends two days a week at college and the rest of the week in the office.",
+      "choices": [
+        {
+          "label": "trainee",
+          "correct": true
+        },
+        {
+          "label": "applicant",
+          "correct": false
+        },
+        {
+          "label": "supplier",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/trainee"
+    },
+    {
+      "id": "supervisor",
+      "word": "supervisor",
+      "es": "supervisor; encargado",
+      "en": "a person whose job is to make sure that other workers do their work correctly",
+      "example": "If you want to change your shift, ask your supervisor: only she can approve it.",
+      "translation": "Si quieres cambiar tu turno, pregunta a tu encargado: solo ella puede aprobarlo.",
+      "prompt": "If you want to change your shift, ask your ___: only she can approve it.",
+      "choices": [
+        {
+          "label": "supervisor",
+          "correct": true
+        },
+        {
+          "label": "appraisal",
+          "correct": false
+        },
+        {
+          "label": "delegate",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/supervisor"
+    },
+    {
+      "id": "workplace",
+      "word": "workplace",
+      "es": "lugar de trabajo",
+      "en": "a building or room where people perform their jobs, or these places generally",
+      "example": "Bullying at the workplace is a problem that managers must take seriously.",
+      "translation": "El acoso en el lugar de trabajo es un problema que los responsables deben tomarse en serio.",
+      "prompt": "Bullying at the ___ is a problem that managers must take seriously.",
+      "choices": [
+        {
+          "label": "workplace",
+          "correct": true
+        },
+        {
+          "label": "workforce",
+          "correct": false
+        },
+        {
+          "label": "vacancy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/workplace"
+    },
+    {
+      "id": "discrimination",
+      "word": "discrimination",
+      "es": "discriminación",
+      "en": "treating a person or group differently, especially in a worse way, because of their race, gender, age, etc.",
+      "example": "She complained about discrimination after she was refused an interview because of her age.",
+      "translation": "Se quejó de discriminación después de que le negaran una entrevista por su edad.",
+      "prompt": "She complained about ___ after she was refused an interview because of her age.",
+      "choices": [
+        {
+          "label": "discrimination",
+          "correct": true
+        },
+        {
+          "label": "pension",
+          "correct": false
+        },
+        {
+          "label": "retirement",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/discrimination"
+    },
+    {
+      "id": "redundancy",
+      "word": "redundancy",
+      "es": "despido por causas económicas; regulación de empleo",
+      "en": "a situation in which someone loses their job because their employer does not need them",
+      "example": "The factory closed and 200 workers faced redundancy.",
+      "translation": "La fábrica cerró y 200 trabajadores se enfrentaron a un despido por causas económicas.",
+      "prompt": "The factory closed and 200 workers faced ___.",
+      "choices": [
+        {
+          "label": "redundancy",
+          "correct": true
+        },
+        {
+          "label": "outsourcing",
+          "correct": false
+        },
+        {
+          "label": "employer",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/redundancy"
     }
   ]
 }
