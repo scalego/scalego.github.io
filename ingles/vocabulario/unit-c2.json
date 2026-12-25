@@ -2,7 +2,7 @@
   "id": "unit-01-c2",
   "level": "C2",
   "topic": "Expresión avanzada",
-  "version": 14,
+  "version": 15,
   "cards": [
     {
       "id": "ubiquitous",
@@ -1995,6 +1995,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/famine"
+    },
+    {
+      "id": "prosecution",
+      "word": "prosecution",
+      "es": "proceso penal; acusación (la parte acusadora)",
+      "en": "the act of prosecuting someone, or the lawyers in a court case who accuse someone of a crime",
+      "example": "Doctors guilty of serious neglect are liable to prosecution.",
+      "translation": "Los médicos culpables de negligencia grave son susceptibles de ser procesados.",
+      "prompt": "Doctors guilty of serious neglect are liable to ___.",
+      "choices": [
+        {
+          "label": "prosecution",
+          "correct": true
+        },
+        {
+          "label": "testimony",
+          "correct": false
+        },
+        {
+          "label": "bail",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/prosecution"
+    },
+    {
+      "id": "prosecutor",
+      "word": "prosecutor",
+      "es": "fiscal; abogado de la acusación",
+      "en": "a lawyer who represents the side in a court case that accuses someone of a crime",
+      "example": "The prosecutor argued that the evidence proved the man had stolen the money.",
+      "translation": "El fiscal sostuvo que las pruebas demostraban que el hombre había robado el dinero.",
+      "prompt": "The ___ argued that the evidence proved the man had stolen the money.",
+      "choices": [
+        {
+          "label": "prosecutor",
+          "correct": true
+        },
+        {
+          "label": "defendant",
+          "correct": false
+        },
+        {
+          "label": "jury",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/prosecutor"
+    },
+    {
+      "id": "conviction",
+      "word": "conviction",
+      "es": "condena; sentencia condenatoria",
+      "en": "the fact of officially being found guilty of a crime, or the act of officially finding someone guilty",
+      "example": "He has a previous conviction for a similar offence.",
+      "translation": "Tiene una condena anterior por un delito similar.",
+      "prompt": "He has a previous ___ for a similar offence.",
+      "choices": [
+        {
+          "label": "conviction",
+          "correct": true
+        },
+        {
+          "label": "acquittal",
+          "correct": false
+        },
+        {
+          "label": "parole",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/conviction"
+    },
+    {
+      "id": "vandalism",
+      "word": "vandalism",
+      "es": "vandalismo",
+      "en": "the crime of intentionally damaging property belonging to other people",
+      "example": "The school spent thousands repairing the damage caused by vandalism.",
+      "translation": "El colegio se gastó miles en reparar los daños causados por el vandalismo.",
+      "prompt": "The school spent thousands repairing the damage caused by ___.",
+      "choices": [
+        {
+          "label": "vandalism",
+          "correct": true
+        },
+        {
+          "label": "smuggling",
+          "correct": false
+        },
+        {
+          "label": "trafficking",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/vandalism"
+    },
+    {
+      "id": "blackmail",
+      "word": "blackmail",
+      "es": "chantaje",
+      "en": "the act of threatening to tell a secret about someone or to harm them unless they give you money",
+      "example": "He was arrested for blackmail after threatening to publish her private emails unless she paid.",
+      "translation": "Fue detenido por chantaje después de amenazar con publicar sus correos privados si no pagaba.",
+      "prompt": "He was arrested for ___ after threatening to publish her private emails unless she paid.",
+      "choices": [
+        {
+          "label": "blackmail",
+          "correct": true
+        },
+        {
+          "label": "perjury",
+          "correct": false
+        },
+        {
+          "label": "extradition",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/blackmail"
+    },
+    {
+      "id": "deterrent",
+      "word": "deterrent",
+      "es": "elemento disuasorio; freno",
+      "en": "something that makes people decide not to do something, especially by making them fear the results",
+      "example": "Higher fines are supposed to act as a deterrent against illegal parking.",
+      "translation": "Se supone que las multas más altas actúan como elemento disuasorio contra el aparcamiento ilegal.",
+      "prompt": "Higher fines are supposed to act as a ___ against illegal parking.",
+      "choices": [
+        {
+          "label": "deterrent",
+          "correct": true
+        },
+        {
+          "label": "testimony",
+          "correct": false
+        },
+        {
+          "label": "warrant",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/deterrent"
     }
   ]
 }
