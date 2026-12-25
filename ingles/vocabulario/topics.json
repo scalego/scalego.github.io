@@ -1212,6 +1212,18 @@
       ]
     },
     {
+      "id": "penal",
+      "title": "Procesos penales y condenas",
+      "cards": [
+        "prosecution",
+        "prosecutor",
+        "conviction",
+        "vandalism",
+        "blackmail",
+        "deterrent"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
