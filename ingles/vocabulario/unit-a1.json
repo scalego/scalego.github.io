@@ -2,7 +2,7 @@
   "id": "unit-01-a1",
   "level": "A1",
   "topic": "Vocabulario A1 por temas",
-  "version": 15,
+  "version": 16,
   "cards": [
     {
       "id": "family",
@@ -2307,6 +2307,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/page"
+    },
+    {
+      "id": "buy",
+      "word": "buy",
+      "es": "comprar",
+      "en": "to get something by paying money for it",
+      "example": "I want to buy a new phone, but they are very expensive.",
+      "translation": "Quiero comprar un teléfono nuevo, pero son muy caros.",
+      "prompt": "I want to ___ a new phone, but they are very expensive.",
+      "choices": [
+        {
+          "label": "buy",
+          "correct": true
+        },
+        {
+          "label": "sell",
+          "correct": false
+        },
+        {
+          "label": "cost",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/buy"
+    },
+    {
+      "id": "pay",
+      "word": "pay",
+      "es": "pagar",
+      "en": "to give money to someone for something you want to buy or for services provided",
+      "example": "You can pay with a card or in cash at the till.",
+      "translation": "Puedes pagar con tarjeta o en efectivo en la caja.",
+      "prompt": "You can ___ with a card or in cash at the till.",
+      "choices": [
+        {
+          "label": "pay",
+          "correct": true
+        },
+        {
+          "label": "cost",
+          "correct": false
+        },
+        {
+          "label": "sell",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pay"
+    },
+    {
+      "id": "money",
+      "word": "money",
+      "es": "dinero",
+      "en": "coins or notes that are used to buy things, or an amount of these that a person has",
+      "example": "I have no money left, so I cannot buy the tickets.",
+      "translation": "No me queda dinero, así que no puedo comprar las entradas.",
+      "prompt": "I have no ___ left, so I cannot buy the tickets.",
+      "choices": [
+        {
+          "label": "money",
+          "correct": true
+        },
+        {
+          "label": "cup",
+          "correct": false
+        },
+        {
+          "label": "plate",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/money"
+    },
+    {
+      "id": "cheap",
+      "word": "cheap",
+      "es": "barato",
+      "en": "costing little money or less than is usual or expected",
+      "example": "The tickets were very cheap, only five euros each.",
+      "translation": "Las entradas eran muy baratas, solo cinco euros cada una.",
+      "prompt": "The tickets were very ___, only five euros each.",
+      "choices": [
+        {
+          "label": "cheap",
+          "correct": true
+        },
+        {
+          "label": "quiet",
+          "correct": false
+        },
+        {
+          "label": "long",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cheap"
+    },
+    {
+      "id": "expensive",
+      "word": "expensive",
+      "es": "caro",
+      "en": "costing a lot of money",
+      "example": "I cannot buy that watch; it is too expensive.",
+      "translation": "No puedo comprar ese reloj; es demasiado caro.",
+      "prompt": "I cannot buy that watch; it is too ___.",
+      "choices": [
+        {
+          "label": "expensive",
+          "correct": true
+        },
+        {
+          "label": "cheap",
+          "correct": false
+        },
+        {
+          "label": "easy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/expensive"
+    },
+    {
+      "id": "bag",
+      "word": "bag",
+      "es": "bolsa",
+      "en": "a soft container made of paper or thin plastic, open at the top, used to hold food and other goods",
+      "example": "She put the apples in a paper bag and carried it home.",
+      "translation": "Metió las manzanas en una bolsa de papel y se la llevó a casa.",
+      "prompt": "She put the apples in a paper ___ and carried it home.",
+      "choices": [
+        {
+          "label": "bag",
+          "correct": true
+        },
+        {
+          "label": "cup",
+          "correct": false
+        },
+        {
+          "label": "plate",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/bag"
     }
   ]
 }
