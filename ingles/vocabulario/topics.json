@@ -205,6 +205,18 @@
       ]
     },
     {
+      "id": "pagar",
+      "title": "Comprar y pagar",
+      "cards": [
+        "buy",
+        "pay",
+        "money",
+        "cheap",
+        "expensive",
+        "bag"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
