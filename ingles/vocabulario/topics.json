@@ -426,6 +426,18 @@
       ]
     },
     {
+      "id": "oficios",
+      "title": "Oficios y profesiones",
+      "cards": [
+        "nurse",
+        "farmer",
+        "chef",
+        "cleaner",
+        "singer",
+        "engineer"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
