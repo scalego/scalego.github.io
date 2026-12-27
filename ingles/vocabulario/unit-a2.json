@@ -2,7 +2,7 @@
   "id": "unit-01-a2",
   "level": "A2",
   "topic": "Vocabulario A2 por temas",
-  "version": 16,
+  "version": 17,
   "cards": [
     {
       "id": "travel",
@@ -2307,6 +2307,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/guidebook"
+    },
+    {
+      "id": "nurse",
+      "word": "nurse",
+      "es": "enfermero, enfermera",
+      "en": "a person whose job is to care for people who are ill or injured, especially in a hospital",
+      "example": "The nurse took my temperature and gave me some water.",
+      "translation": "La enfermera me tomó la temperatura y me dio un poco de agua.",
+      "prompt": "The ___ took my temperature and gave me some water.",
+      "choices": [
+        {
+          "label": "nurse",
+          "correct": true
+        },
+        {
+          "label": "driver",
+          "correct": false
+        },
+        {
+          "label": "teacher",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/nurse"
+    },
+    {
+      "id": "farmer",
+      "word": "farmer",
+      "es": "agricultor, granjero",
+      "en": "a person who owns or manages a farm",
+      "example": "The farmer gets up at five to feed the animals.",
+      "translation": "El granjero se levanta a las cinco para dar de comer a los animales.",
+      "prompt": "The ___ gets up at five to feed the animals.",
+      "choices": [
+        {
+          "label": "farmer",
+          "correct": true
+        },
+        {
+          "label": "waiter",
+          "correct": false
+        },
+        {
+          "label": "secretary",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/farmer"
+    },
+    {
+      "id": "chef",
+      "word": "chef",
+      "es": "chef, jefe de cocina",
+      "en": "a skilled and trained cook who works in a hotel or restaurant, especially the most important cook",
+      "example": "The chef in this restaurant cooks fish very well.",
+      "translation": "El chef de este restaurante cocina muy bien el pescado.",
+      "prompt": "The ___ in this restaurant cooks fish very well.",
+      "choices": [
+        {
+          "label": "chef",
+          "correct": true
+        },
+        {
+          "label": "actor",
+          "correct": false
+        },
+        {
+          "label": "lawyer",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/chef"
+    },
+    {
+      "id": "cleaner",
+      "word": "cleaner",
+      "es": "limpiador, limpiadora; persona de la limpieza",
+      "en": "a person whose job is to clean houses, offices or public places",
+      "example": "The cleaner comes to the office every evening to wash the floors.",
+      "translation": "La persona de la limpieza viene a la oficina todas las tardes a limpiar los suelos.",
+      "prompt": "The ___ comes to the office every evening to wash the floors.",
+      "choices": [
+        {
+          "label": "cleaner",
+          "correct": true
+        },
+        {
+          "label": "guard",
+          "correct": false
+        },
+        {
+          "label": "builder",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/cleaner"
+    },
+    {
+      "id": "singer",
+      "word": "singer",
+      "es": "cantante",
+      "en": "a person who sings",
+      "example": "She is a famous singer and performs in concerts all over the world.",
+      "translation": "Es una cantante famosa y actúa en conciertos por todo el mundo.",
+      "prompt": "She is a famous ___ and performs in concerts all over the world.",
+      "choices": [
+        {
+          "label": "singer",
+          "correct": true
+        },
+        {
+          "label": "postman",
+          "correct": false
+        },
+        {
+          "label": "shopassistant",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/singer"
+    },
+    {
+      "id": "engineer",
+      "word": "engineer",
+      "es": "ingeniero, ingeniera",
+      "en": "a person whose job is to design or build machines, engines, or electrical equipment, or roads, bridges, etc.",
+      "example": "My brother is an engineer and he designs bridges.",
+      "translation": "Mi hermano es ingeniero y diseña puentes.",
+      "prompt": "My brother is an ___ and he designs bridges.",
+      "choices": [
+        {
+          "label": "engineer",
+          "correct": true
+        },
+        {
+          "label": "police",
+          "correct": false
+        },
+        {
+          "label": "doctor",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/engineer"
     }
   ]
 }
