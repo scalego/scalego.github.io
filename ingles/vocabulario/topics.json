@@ -647,6 +647,18 @@
       ]
     },
     {
+      "id": "sentimientos",
+      "title": "Cómo me siento",
+      "cards": [
+        "grateful",
+        "embarrassed",
+        "disappointed",
+        "lonely",
+        "annoyed",
+        "exhausted"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
