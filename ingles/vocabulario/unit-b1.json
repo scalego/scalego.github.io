@@ -2,7 +2,7 @@
   "id": "unit-01-b1",
   "level": "B1",
   "topic": "Vocabulario B1 por temas",
-  "version": 16,
+  "version": 17,
   "cards": [
     {
       "id": "achieve",
@@ -2307,6 +2307,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/brake"
+    },
+    {
+      "id": "grateful",
+      "word": "grateful",
+      "es": "agradecido",
+      "en": "showing or expressing thanks, especially to another person",
+      "example": "She wrote a card to say she was grateful for all the help.",
+      "translation": "Escribió una tarjeta para decir que estaba agradecida por toda la ayuda.",
+      "prompt": "She wrote a card to say she was ___ for all the help.",
+      "choices": [
+        {
+          "label": "grateful",
+          "correct": true
+        },
+        {
+          "label": "jealous",
+          "correct": false
+        },
+        {
+          "label": "curious",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/grateful"
+    },
+    {
+      "id": "embarrassed",
+      "word": "embarrassed",
+      "es": "avergonzado",
+      "en": "feeling ashamed or shy",
+      "example": "He went red and felt embarrassed when he fell in front of everyone.",
+      "translation": "Se puso rojo y se sintió avergonzado cuando se cayó delante de todos.",
+      "prompt": "He went red and felt ___ when he fell in front of everyone.",
+      "choices": [
+        {
+          "label": "embarrassed",
+          "correct": true
+        },
+        {
+          "label": "selfish",
+          "correct": false
+        },
+        {
+          "label": "bitter",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/embarrassed"
+    },
+    {
+      "id": "disappointed",
+      "word": "disappointed",
+      "es": "decepcionado",
+      "en": "unhappy because someone or something was not as good as you hoped or expected",
+      "example": "The film was boring, so we were disappointed.",
+      "translation": "La película era aburrida, así que quedamos decepcionados.",
+      "prompt": "The film was boring, so we were ___.",
+      "choices": [
+        {
+          "label": "disappointed",
+          "correct": true
+        },
+        {
+          "label": "jealous",
+          "correct": false
+        },
+        {
+          "label": "raw",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/disappointed"
+    },
+    {
+      "id": "lonely",
+      "word": "lonely",
+      "es": "solitario",
+      "en": "unhappy because you are not with other people",
+      "example": "Since he moved to a new city, he has no friends and feels lonely.",
+      "translation": "Desde que se mudó a una ciudad nueva, no tiene amigos y se siente solo.",
+      "prompt": "Since he moved to a new city, he has no friends and feels ___.",
+      "choices": [
+        {
+          "label": "lonely",
+          "correct": true
+        },
+        {
+          "label": "curious",
+          "correct": false
+        },
+        {
+          "label": "selfish",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/lonely"
+    },
+    {
+      "id": "annoyed",
+      "word": "annoyed",
+      "es": "molesto, irritado",
+      "en": "slightly angry",
+      "example": "The neighbours play loud music at midnight and we are annoyed.",
+      "translation": "Los vecinos ponen música alta a medianoche y estamos molestos.",
+      "prompt": "The neighbours play loud music at midnight and we are ___.",
+      "choices": [
+        {
+          "label": "annoyed",
+          "correct": true
+        },
+        {
+          "label": "anxious",
+          "correct": false
+        },
+        {
+          "label": "bitter",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/annoyed"
+    },
+    {
+      "id": "exhausted",
+      "word": "exhausted",
+      "es": "agotado",
+      "en": "extremely tired",
+      "example": "After the long journey she was exhausted and went straight to bed.",
+      "translation": "Después del largo viaje estaba agotada y se fue directa a la cama.",
+      "prompt": "After the long journey she was ___ and went straight to bed.",
+      "choices": [
+        {
+          "label": "exhausted",
+          "correct": true
+        },
+        {
+          "label": "nervous",
+          "correct": false
+        },
+        {
+          "label": "raw",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/exhausted"
     }
   ]
 }
