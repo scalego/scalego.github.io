@@ -2,7 +2,7 @@
   "id": "work-planning-b2",
   "level": "B2",
   "topic": "Vocabulario B2 por temas",
-  "version": 16,
+  "version": 17,
   "cards": [
     {
       "id": "deadline",
@@ -2307,6 +2307,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/draft"
+    },
+    {
+      "id": "advertising",
+      "word": "advertising",
+      "es": "publicidad (la actividad)",
+      "en": "the business of making advertisements to persuade people to buy things",
+      "example": "Advertising is everywhere: on television, online and on the sides of buses.",
+      "translation": "La publicidad está en todas partes: en la televisión, en internet y en los laterales de los autobuses.",
+      "prompt": "___ is everywhere: on television, online and on the sides of buses.",
+      "choices": [
+        {
+          "label": "advertising",
+          "correct": true
+        },
+        {
+          "label": "retail",
+          "correct": false
+        },
+        {
+          "label": "packaging",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/advertising"
+    },
+    {
+      "id": "brand",
+      "word": "brand",
+      "es": "marca (comercial)",
+      "en": "a type of product made by a particular company and sold under a particular name",
+      "example": "This shop only sells one brand of coffee, so there is no choice.",
+      "translation": "Esta tienda solo vende una marca de café, así que no hay donde elegir.",
+      "prompt": "This shop only sells one ___ of coffee, so there is no choice.",
+      "choices": [
+        {
+          "label": "brand",
+          "correct": true
+        },
+        {
+          "label": "logo",
+          "correct": false
+        },
+        {
+          "label": "packaging",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/brand"
+    },
+    {
+      "id": "consumer",
+      "word": "consumer",
+      "es": "consumidor, consumidora",
+      "en": "a person who buys goods or services for their own use",
+      "example": "Every consumer has the right to return a product within fourteen days.",
+      "translation": "Todo consumidor tiene derecho a devolver un producto en un plazo de catorce días.",
+      "prompt": "Every ___ has the right to return a product within fourteen days.",
+      "choices": [
+        {
+          "label": "consumer",
+          "correct": true
+        },
+        {
+          "label": "sponsor",
+          "correct": false
+        },
+        {
+          "label": "competitor",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/consumer"
+    },
+    {
+      "id": "marketing",
+      "word": "marketing",
+      "es": "márketing; comercialización",
+      "en": "the work of encouraging people to buy a product, for example by advertising it in an attractive way",
+      "example": "The marketing team decided to advertise the new phone on social media.",
+      "translation": "El equipo de márketing decidió anunciar el nuevo teléfono en las redes sociales.",
+      "prompt": "The ___ team decided to advertise the new phone on social media.",
+      "choices": [
+        {
+          "label": "marketing",
+          "correct": true
+        },
+        {
+          "label": "packaging",
+          "correct": false
+        },
+        {
+          "label": "retail",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/marketing"
+    },
+    {
+      "id": "promote",
+      "word": "promote",
+      "es": "promocionar (un producto)",
+      "en": "to advertise something in order to make people want it",
+      "example": "They paid a famous singer to promote the drink in a television advert.",
+      "translation": "Pagaron a una cantante famosa para promocionar la bebida en un anuncio de televisión.",
+      "prompt": "They paid a famous singer to ___ the drink in a television advert.",
+      "choices": [
+        {
+          "label": "promote",
+          "correct": true
+        },
+        {
+          "label": "announce",
+          "correct": false
+        },
+        {
+          "label": "refund",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/promote"
+    },
+    {
+      "id": "commercial",
+      "word": "commercial",
+      "es": "comercial",
+      "en": "related to buying and selling things",
+      "example": "The film was a commercial success, although critics did not like it.",
+      "translation": "La película fue un éxito comercial, aunque a los críticos no les gustó.",
+      "prompt": "The film was a ___ success, although critics did not like it.",
+      "choices": [
+        {
+          "label": "commercial",
+          "correct": true
+        },
+        {
+          "label": "residential",
+          "correct": false
+        },
+        {
+          "label": "industrial",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/commercial"
     }
   ]
 }
