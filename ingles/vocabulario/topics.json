@@ -868,6 +868,18 @@
       ]
     },
     {
+      "id": "publicidad",
+      "title": "Publicidad y consumo",
+      "cards": [
+        "advertising",
+        "brand",
+        "consumer",
+        "marketing",
+        "promote",
+        "commercial"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
