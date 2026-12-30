@@ -2,7 +2,7 @@
   "id": "work-decisions-c1",
   "level": "C1",
   "topic": "Trabajo y decisiones",
-  "version": 16,
+  "version": 17,
   "cards": [
     {
       "id": "setback",
@@ -2139,6 +2139,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/redundancy"
+    },
+    {
+      "id": "attain",
+      "word": "attain",
+      "es": "alcanzar; lograr",
+      "en": "to reach or succeed in getting something",
+      "example": "She worked for years to attain the rank of captain.",
+      "translation": "Trabajó durante años para alcanzar el rango de capitana.",
+      "prompt": "She worked for years to ___ the rank of captain.",
+      "choices": [
+        {
+          "label": "attain",
+          "correct": true
+        },
+        {
+          "label": "exceed",
+          "correct": false
+        },
+        {
+          "label": "facilitate",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/attain"
+    },
+    {
+      "id": "pursue",
+      "word": "pursue",
+      "es": "perseguir; dedicarse a",
+      "en": "to try to do or achieve a plan or activity over a period of time",
+      "example": "He decided to pursue a career in medicine after school.",
+      "translation": "Decidió dedicarse a la medicina al terminar el instituto.",
+      "prompt": "He decided to ___ a career in medicine after school.",
+      "choices": [
+        {
+          "label": "pursue",
+          "correct": true
+        },
+        {
+          "label": "attain",
+          "correct": false
+        },
+        {
+          "label": "resemble",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pursue"
+    },
+    {
+      "id": "facilitate",
+      "word": "facilitate",
+      "es": "facilitar",
+      "en": "to make something possible or easier",
+      "example": "The new software will facilitate communication between the two departments.",
+      "translation": "El nuevo programa facilitará la comunicación entre los dos departamentos.",
+      "prompt": "The new software will ___ communication between the two departments.",
+      "choices": [
+        {
+          "label": "facilitate",
+          "correct": true
+        },
+        {
+          "label": "diminish",
+          "correct": false
+        },
+        {
+          "label": "attain",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/facilitate"
+    },
+    {
+      "id": "enhance",
+      "word": "enhance",
+      "es": "mejorar; realzar",
+      "en": "to improve the quality, amount or strength of something",
+      "example": "Fresh herbs can enhance the flavour of a simple soup.",
+      "translation": "Las hierbas frescas pueden realzar el sabor de una sopa sencilla.",
+      "prompt": "Fresh herbs can ___ the flavour of a simple soup.",
+      "choices": [
+        {
+          "label": "enhance",
+          "correct": true
+        },
+        {
+          "label": "restrain",
+          "correct": false
+        },
+        {
+          "label": "exceed",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/enhance"
+    },
+    {
+      "id": "exceed",
+      "word": "exceed",
+      "es": "superar; exceder",
+      "en": "to be greater than a number or amount, or to go past an allowed limit",
+      "example": "The final cost must not exceed the budget we agreed.",
+      "translation": "El coste final no debe superar el presupuesto acordado.",
+      "prompt": "The final cost must not ___ the budget we agreed.",
+      "choices": [
+        {
+          "label": "exceed",
+          "correct": true
+        },
+        {
+          "label": "facilitate",
+          "correct": false
+        },
+        {
+          "label": "undertake",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/exceed"
+    },
+    {
+      "id": "sustain",
+      "word": "sustain",
+      "es": "mantener; sostener",
+      "en": "to cause or allow something to continue for a period of time",
+      "example": "The charity relies on donations to sustain its work in the region.",
+      "translation": "La ONG depende de las donaciones para mantener su trabajo en la región.",
+      "prompt": "The charity relies on donations to ___ its work in the region.",
+      "choices": [
+        {
+          "label": "sustain",
+          "correct": true
+        },
+        {
+          "label": "attain",
+          "correct": false
+        },
+        {
+          "label": "perceive",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/sustain"
     }
   ]
 }
