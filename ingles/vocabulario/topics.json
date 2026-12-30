@@ -1076,6 +1076,18 @@
       ]
     },
     {
+      "id": "metas",
+      "title": "Metas y proyectos",
+      "cards": [
+        "attain",
+        "pursue",
+        "facilitate",
+        "enhance",
+        "exceed",
+        "sustain"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
