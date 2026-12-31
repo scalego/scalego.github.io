@@ -2,7 +2,7 @@
   "id": "unit-01-c2",
   "level": "C2",
   "topic": "Expresión avanzada",
-  "version": 15,
+  "version": 16,
   "cards": [
     {
       "id": "ubiquitous",
@@ -2139,6 +2139,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/deterrent"
+    },
+    {
+      "id": "fluctuate",
+      "word": "fluctuate",
+      "es": "fluctuar; oscilar",
+      "en": "to change, especially continuously and between one level or thing and another",
+      "example": "Sales fluctuate between 20 and 30 units each month, depending on the season.",
+      "translation": "Las ventas fluctúan entre 20 y 30 unidades al mes, según la temporada.",
+      "prompt": "Sales ___ between 20 and 30 units each month, depending on the season.",
+      "choices": [
+        {
+          "label": "fluctuate",
+          "correct": true
+        },
+        {
+          "label": "persist",
+          "correct": false
+        },
+        {
+          "label": "erode",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/fluctuate"
+    },
+    {
+      "id": "persist",
+      "word": "persist",
+      "es": "persistir; mantenerse",
+      "en": "If an unpleasant feeling or situation persists, it continues to exist",
+      "example": "If the pain persists, you should see a doctor this week.",
+      "translation": "Si el dolor persiste, deberías ver a un médico esta semana.",
+      "prompt": "If the pain ___, you should see a doctor this week.",
+      "choices": [
+        {
+          "label": "persist",
+          "correct": true
+        },
+        {
+          "label": "fluctuate",
+          "correct": false
+        },
+        {
+          "label": "erode",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/persist"
+    },
+    {
+      "id": "erode",
+      "word": "erode",
+      "es": "erosionar; desgastar",
+      "en": "to rub or be rubbed away gradually",
+      "example": "Waves have slowly eroded the cliffs along this coast.",
+      "translation": "Las olas han erosionado poco a poco los acantilados de esta costa.",
+      "prompt": "Waves have slowly ___ the cliffs along this coast.",
+      "choices": [
+        {
+          "label": "erode",
+          "correct": true
+        },
+        {
+          "label": "persist",
+          "correct": false
+        },
+        {
+          "label": "fluctuate",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/erode"
+    },
+    {
+      "id": "marginal",
+      "word": "marginal",
+      "es": "marginal; escaso",
+      "en": "very small in amount or effect",
+      "example": "The change had only a marginal effect on costs: about one per cent.",
+      "translation": "El cambio tuvo un efecto marginal en los costes: alrededor del uno por ciento.",
+      "prompt": "The change had only a ___ effect on costs: about one per cent.",
+      "choices": [
+        {
+          "label": "marginal",
+          "correct": true
+        },
+        {
+          "label": "profound",
+          "correct": false
+        },
+        {
+          "label": "radical",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/marginal"
+    },
+    {
+      "id": "negligible",
+      "word": "negligible",
+      "es": "insignificante; despreciable",
+      "en": "too slight or small in amount to be of importance",
+      "example": "The risk is negligible, so we can safely ignore it.",
+      "translation": "El riesgo es insignificante, así que podemos ignorarlo sin problema.",
+      "prompt": "The risk is ___, so we can safely ignore it.",
+      "choices": [
+        {
+          "label": "negligible",
+          "correct": true
+        },
+        {
+          "label": "radical",
+          "correct": false
+        },
+        {
+          "label": "predominant",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/negligible"
+    },
+    {
+      "id": "predominant",
+      "word": "predominant",
+      "es": "predominante",
+      "en": "more noticeable or important, or larger in number, than others",
+      "example": "Rice is the predominant crop in this region; almost every field grows it.",
+      "translation": "El arroz es el cultivo predominante en esta región; casi todos los campos lo cultivan.",
+      "prompt": "Rice is the ___ crop in this region; almost every field grows it.",
+      "choices": [
+        {
+          "label": "predominant",
+          "correct": true
+        },
+        {
+          "label": "marginal",
+          "correct": false
+        },
+        {
+          "label": "negligible",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/predominant"
     }
   ]
 }
