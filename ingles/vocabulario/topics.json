@@ -1284,6 +1284,18 @@
       ]
     },
     {
+      "id": "tendencias",
+      "title": "Cambios y tendencias",
+      "cards": [
+        "fluctuate",
+        "persist",
+        "erode",
+        "marginal",
+        "negligible",
+        "predominant"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
