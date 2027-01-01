@@ -217,6 +217,18 @@
       ]
     },
     {
+      "id": "ocio",
+      "title": "Tiempo libre y aficiones",
+      "cards": [
+        "music",
+        "guitar",
+        "photo",
+        "camera",
+        "television",
+        "tennis"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
