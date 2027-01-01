@@ -2,7 +2,7 @@
   "id": "unit-01-a1",
   "level": "A1",
   "topic": "Vocabulario A1 por temas",
-  "version": 16,
+  "version": 17,
   "cards": [
     {
       "id": "family",
@@ -2451,6 +2451,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/bag"
+    },
+    {
+      "id": "music",
+      "word": "music",
+      "es": "música",
+      "en": "sounds made by instruments, voices or computers that people enjoy listening to",
+      "example": "I listen to music on my phone every morning.",
+      "translation": "Escucho música en el móvil todas las mañanas.",
+      "prompt": "I listen to ___ on my phone every morning.",
+      "choices": [
+        {
+          "label": "music",
+          "correct": true
+        },
+        {
+          "label": "photo",
+          "correct": false
+        },
+        {
+          "label": "tennis",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/music"
+    },
+    {
+      "id": "guitar",
+      "word": "guitar",
+      "es": "guitarra",
+      "en": "a musical instrument with strings that you play with your fingers",
+      "example": "He plays the guitar in a small band.",
+      "translation": "Toca la guitarra en un grupo pequeño.",
+      "prompt": "He plays the ___ in a small band.",
+      "choices": [
+        {
+          "label": "guitar",
+          "correct": true
+        },
+        {
+          "label": "camera",
+          "correct": false
+        },
+        {
+          "label": "television",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/guitar"
+    },
+    {
+      "id": "photo",
+      "word": "photo",
+      "es": "foto; fotografía",
+      "en": "a picture made with a camera",
+      "example": "She took a photo of the family in the park.",
+      "translation": "Hizo una foto de la familia en el parque.",
+      "prompt": "She took a ___ of the family in the park.",
+      "choices": [
+        {
+          "label": "photo",
+          "correct": true
+        },
+        {
+          "label": "music",
+          "correct": false
+        },
+        {
+          "label": "guitar",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/photo"
+    },
+    {
+      "id": "camera",
+      "word": "camera",
+      "es": "cámara de fotos",
+      "en": "a device for taking photographs or making films",
+      "example": "My father bought a new camera for our holiday.",
+      "translation": "Mi padre compró una cámara nueva para las vacaciones.",
+      "prompt": "My father bought a new ___ for our holiday.",
+      "choices": [
+        {
+          "label": "camera",
+          "correct": true
+        },
+        {
+          "label": "tennis",
+          "correct": false
+        },
+        {
+          "label": "television",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/camera"
+    },
+    {
+      "id": "television",
+      "word": "television",
+      "es": "televisión; televisor",
+      "en": "a device with a screen that shows programmes and pictures",
+      "example": "We watch the news on television after dinner.",
+      "translation": "Vemos las noticias en la televisión después de cenar.",
+      "prompt": "We watch the news on ___ after dinner.",
+      "choices": [
+        {
+          "label": "television",
+          "correct": true
+        },
+        {
+          "label": "camera",
+          "correct": false
+        },
+        {
+          "label": "photo",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/television"
+    },
+    {
+      "id": "tennis",
+      "word": "tennis",
+      "es": "tenis",
+      "en": "a game in which two or four people hit a small ball over a net",
+      "example": "They play tennis on Saturdays at the sports centre.",
+      "translation": "Juegan al tenis los sábados en el polideportivo.",
+      "prompt": "They play ___ on Saturdays at the sports centre.",
+      "choices": [
+        {
+          "label": "tennis",
+          "correct": true
+        },
+        {
+          "label": "music",
+          "correct": false
+        },
+        {
+          "label": "guitar",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/tennis"
     }
   ]
 }
