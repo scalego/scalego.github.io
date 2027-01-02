@@ -2,7 +2,7 @@
   "id": "unit-01-a2",
   "level": "A2",
   "topic": "Vocabulario A2 por temas",
-  "version": 17,
+  "version": 18,
   "cards": [
     {
       "id": "travel",
@@ -2451,6 +2451,150 @@
         }
       ],
       "source": "https://dictionary.cambridge.org/dictionary/english/engineer"
+    },
+    {
+      "id": "worried",
+      "word": "worried",
+      "es": "preocupado, preocupada",
+      "en": "unhappy because you are thinking about problems that might happen",
+      "example": "I am worried about the flight because there is a big storm.",
+      "translation": "Estoy preocupado por el vuelo porque hay una gran tormenta.",
+      "prompt": "I am ___ about the flight because there is a big storm.",
+      "choices": [
+        {
+          "label": "worried",
+          "correct": true
+        },
+        {
+          "label": "glad",
+          "correct": false
+        },
+        {
+          "label": "pleased",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/worried"
+    },
+    {
+      "id": "afraid",
+      "word": "afraid",
+      "es": "asustado, asustada; con miedo",
+      "en": "feeling fear",
+      "example": "She is afraid of dogs, so she never goes near them.",
+      "translation": "Tiene miedo de los perros, así que nunca se acerca a ellos.",
+      "prompt": "She is ___ of dogs, so she never goes near them.",
+      "choices": [
+        {
+          "label": "afraid",
+          "correct": true
+        },
+        {
+          "label": "glad",
+          "correct": false
+        },
+        {
+          "label": "surprised",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/afraid"
+    },
+    {
+      "id": "surprised",
+      "word": "surprised",
+      "es": "sorprendido, sorprendida",
+      "en": "feeling that something has happened that you did not expect",
+      "example": "We were surprised when the shop gave us a free gift.",
+      "translation": "Nos sorprendió que la tienda nos diera un regalo gratis.",
+      "prompt": "We were ___ when the shop gave us a free gift.",
+      "choices": [
+        {
+          "label": "surprised",
+          "correct": true
+        },
+        {
+          "label": "worried",
+          "correct": false
+        },
+        {
+          "label": "unhappy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/surprised"
+    },
+    {
+      "id": "glad",
+      "word": "glad",
+      "es": "contento, contenta",
+      "en": "pleased and happy about something",
+      "example": "I am glad to hear that your mother is better.",
+      "translation": "Me alegro de saber que tu madre está mejor.",
+      "prompt": "I am ___ to hear that your mother is better.",
+      "choices": [
+        {
+          "label": "glad",
+          "correct": true
+        },
+        {
+          "label": "worried",
+          "correct": false
+        },
+        {
+          "label": "unhappy",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/glad"
+    },
+    {
+      "id": "unhappy",
+      "word": "unhappy",
+      "es": "descontento, descontenta; triste",
+      "en": "sad or not satisfied",
+      "example": "He is unhappy because he lost his keys again.",
+      "translation": "Está descontento porque ha vuelto a perder las llaves.",
+      "prompt": "He is ___ because he lost his keys again.",
+      "choices": [
+        {
+          "label": "unhappy",
+          "correct": true
+        },
+        {
+          "label": "glad",
+          "correct": false
+        },
+        {
+          "label": "pleased",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/unhappy"
+    },
+    {
+      "id": "pleased",
+      "word": "pleased",
+      "es": "satisfecho, satisfecha",
+      "en": "happy or satisfied",
+      "example": "The teacher was pleased with my homework this week.",
+      "translation": "La profesora quedó satisfecha con mis deberes esta semana.",
+      "prompt": "The teacher was ___ with my homework this week.",
+      "choices": [
+        {
+          "label": "pleased",
+          "correct": true
+        },
+        {
+          "label": "worried",
+          "correct": false
+        },
+        {
+          "label": "afraid",
+          "correct": false
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/dictionary/english/pleased"
     }
   ]
 }
