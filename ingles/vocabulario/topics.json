@@ -450,6 +450,18 @@
       ]
     },
     {
+      "id": "sentimientos",
+      "title": "Sentimientos y estados de ánimo",
+      "cards": [
+        "worried",
+        "afraid",
+        "surprised",
+        "glad",
+        "unhappy",
+        "pleased"
+      ]
+    },
+    {
       "id": "variado",
       "title": "Variado",
       "cards": [
